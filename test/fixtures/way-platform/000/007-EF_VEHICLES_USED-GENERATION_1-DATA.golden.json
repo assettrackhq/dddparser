@@ -1,0 +1,3606 @@
+{
+  "newestRecordIndex": 31,
+  "records": [
+    {
+      "vehicleOdometerBeginKm": 195000,
+      "vehicleOdometerEndKm": 195000,
+      "vehicleFirstUse": "2020-01-01T00:00:00Z",
+      "vehicleLastUse": "2020-01-01T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 401,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 195000,
+      "vehicleOdometerEndKm": 195000,
+      "vehicleFirstUse": "2020-01-02T00:00:00Z",
+      "vehicleLastUse": "2020-01-02T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 402,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 195000,
+      "vehicleOdometerEndKm": 195000,
+      "vehicleFirstUse": "2020-01-03T00:00:00Z",
+      "vehicleLastUse": "2020-01-03T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 403,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 195000,
+      "vehicleOdometerEndKm": 195000,
+      "vehicleFirstUse": "2020-01-04T00:00:00Z",
+      "vehicleLastUse": "2020-01-04T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 404,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 195000,
+      "vehicleOdometerEndKm": 195000,
+      "vehicleFirstUse": "2020-01-05T00:00:00Z",
+      "vehicleLastUse": "2020-01-05T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 405,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 195000,
+      "vehicleOdometerEndKm": 195000,
+      "vehicleFirstUse": "2020-01-06T00:00:00Z",
+      "vehicleLastUse": "2020-01-06T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 406,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 195000,
+      "vehicleOdometerEndKm": 195000,
+      "vehicleFirstUse": "2020-01-07T00:00:00Z",
+      "vehicleLastUse": "2020-01-07T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 407,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 195000,
+      "vehicleOdometerEndKm": 195000,
+      "vehicleFirstUse": "2020-01-08T00:00:00Z",
+      "vehicleLastUse": "2020-01-08T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 408,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 195000,
+      "vehicleOdometerEndKm": 195000,
+      "vehicleFirstUse": "2020-01-09T00:00:00Z",
+      "vehicleLastUse": "2020-01-09T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 409,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 195000,
+      "vehicleOdometerEndKm": 195000,
+      "vehicleFirstUse": "2020-01-10T00:00:00Z",
+      "vehicleLastUse": "2020-01-10T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 410,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 195000,
+      "vehicleOdometerEndKm": 196000,
+      "vehicleFirstUse": "2020-01-11T00:00:00Z",
+      "vehicleLastUse": "2020-01-11T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 411,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 196000,
+      "vehicleOdometerEndKm": 196000,
+      "vehicleFirstUse": "2020-01-12T00:00:00Z",
+      "vehicleLastUse": "2020-01-12T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 412,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 196000,
+      "vehicleOdometerEndKm": 196000,
+      "vehicleFirstUse": "2020-01-13T00:00:00Z",
+      "vehicleLastUse": "2020-01-13T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 413,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 196000,
+      "vehicleOdometerEndKm": 196000,
+      "vehicleFirstUse": "2020-01-14T00:00:00Z",
+      "vehicleLastUse": "2020-01-14T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 414,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 196000,
+      "vehicleOdometerEndKm": 196000,
+      "vehicleFirstUse": "2020-01-15T00:00:00Z",
+      "vehicleLastUse": "2020-01-15T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 415,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 196000,
+      "vehicleOdometerEndKm": 196000,
+      "vehicleFirstUse": "2020-01-16T00:00:00Z",
+      "vehicleLastUse": "2020-01-16T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 416,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 196000,
+      "vehicleOdometerEndKm": 196000,
+      "vehicleFirstUse": "2020-01-17T00:00:00Z",
+      "vehicleLastUse": "2020-01-17T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 417,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 196000,
+      "vehicleOdometerEndKm": 196000,
+      "vehicleFirstUse": "2020-01-18T00:00:00Z",
+      "vehicleLastUse": "2020-01-18T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 418,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 196000,
+      "vehicleOdometerEndKm": 196000,
+      "vehicleFirstUse": "2020-01-19T00:00:00Z",
+      "vehicleLastUse": "2020-01-19T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 419,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 196000,
+      "vehicleOdometerEndKm": 196000,
+      "vehicleFirstUse": "2020-01-20T00:00:00Z",
+      "vehicleLastUse": "2020-01-20T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 420,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 196000,
+      "vehicleOdometerEndKm": 197000,
+      "vehicleFirstUse": "2020-01-21T00:00:00Z",
+      "vehicleLastUse": "2020-01-21T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 421,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 197000,
+      "vehicleOdometerEndKm": 197000,
+      "vehicleFirstUse": "2020-01-22T00:00:00Z",
+      "vehicleLastUse": "2020-01-22T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 422,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 197000,
+      "vehicleOdometerEndKm": 197000,
+      "vehicleFirstUse": "2020-01-23T00:00:00Z",
+      "vehicleLastUse": "2020-01-23T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 423,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 197000,
+      "vehicleOdometerEndKm": 197000,
+      "vehicleFirstUse": "2020-01-24T00:00:00Z",
+      "vehicleLastUse": "2020-01-24T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 424,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 197000,
+      "vehicleOdometerEndKm": 197000,
+      "vehicleFirstUse": "2020-01-25T00:00:00Z",
+      "vehicleLastUse": "2020-01-25T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 425,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 197000,
+      "vehicleOdometerEndKm": 197000,
+      "vehicleFirstUse": "2020-01-26T00:00:00Z",
+      "vehicleLastUse": "2020-01-26T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 426,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 197000,
+      "vehicleOdometerEndKm": 197000,
+      "vehicleFirstUse": "2020-01-27T00:00:00Z",
+      "vehicleLastUse": "2020-01-27T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 427,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 197000,
+      "vehicleOdometerEndKm": 197000,
+      "vehicleFirstUse": "2020-01-28T00:00:00Z",
+      "vehicleLastUse": "2020-01-28T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 428,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 197000,
+      "vehicleOdometerEndKm": 197000,
+      "vehicleFirstUse": "2020-01-29T00:00:00Z",
+      "vehicleLastUse": "2020-01-29T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 429,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 197000,
+      "vehicleOdometerEndKm": 197000,
+      "vehicleFirstUse": "2020-01-30T00:00:00Z",
+      "vehicleLastUse": "2020-01-30T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 430,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 197000,
+      "vehicleOdometerEndKm": 198000,
+      "vehicleFirstUse": "2020-01-31T00:00:00Z",
+      "vehicleLastUse": "2020-01-31T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 431,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 305000,
+      "vehicleOdometerEndKm": 16777000,
+      "vehicleFirstUse": "2020-02-01T00:00:00Z",
+      "vehicleLastUse": "2020-02-01T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 432,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 283000,
+      "vehicleOdometerEndKm": 283000,
+      "vehicleFirstUse": "2020-02-02T00:00:00Z",
+      "vehicleLastUse": "2020-02-02T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 233,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 283000,
+      "vehicleOdometerEndKm": 283000,
+      "vehicleFirstUse": "2020-02-03T00:00:00Z",
+      "vehicleLastUse": "2020-02-03T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 234,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 283000,
+      "vehicleOdometerEndKm": 283000,
+      "vehicleFirstUse": "2020-02-04T00:00:00Z",
+      "vehicleLastUse": "2020-02-04T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 235,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 283000,
+      "vehicleOdometerEndKm": 283000,
+      "vehicleFirstUse": "2020-02-05T00:00:00Z",
+      "vehicleLastUse": "2020-02-05T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 236,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 283000,
+      "vehicleOdometerEndKm": 283000,
+      "vehicleFirstUse": "2020-02-06T00:00:00Z",
+      "vehicleLastUse": "2020-02-06T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 237,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 283000,
+      "vehicleOdometerEndKm": 283000,
+      "vehicleFirstUse": "2020-02-07T00:00:00Z",
+      "vehicleLastUse": "2020-02-07T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 238,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 284000,
+      "vehicleOdometerEndKm": 284000,
+      "vehicleFirstUse": "2020-02-08T00:00:00Z",
+      "vehicleLastUse": "2020-02-08T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 239,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 284000,
+      "vehicleOdometerEndKm": 284000,
+      "vehicleFirstUse": "2020-02-09T00:00:00Z",
+      "vehicleLastUse": "2020-02-09T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 240,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 284000,
+      "vehicleOdometerEndKm": 284000,
+      "vehicleFirstUse": "2020-02-10T00:00:00Z",
+      "vehicleLastUse": "2020-02-10T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 241,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 284000,
+      "vehicleOdometerEndKm": 284000,
+      "vehicleFirstUse": "2020-02-11T00:00:00Z",
+      "vehicleLastUse": "2020-02-11T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 242,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 284000,
+      "vehicleOdometerEndKm": 284000,
+      "vehicleFirstUse": "2020-02-12T00:00:00Z",
+      "vehicleLastUse": "2020-02-12T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 243,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 284000,
+      "vehicleOdometerEndKm": 284000,
+      "vehicleFirstUse": "2020-02-13T00:00:00Z",
+      "vehicleLastUse": "2020-02-13T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 244,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 284000,
+      "vehicleOdometerEndKm": 284000,
+      "vehicleFirstUse": "2020-02-14T00:00:00Z",
+      "vehicleLastUse": "2020-02-14T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 245,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 284000,
+      "vehicleOdometerEndKm": 284000,
+      "vehicleFirstUse": "2020-02-15T00:00:00Z",
+      "vehicleLastUse": "2020-02-15T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 246,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 284000,
+      "vehicleOdometerEndKm": 284000,
+      "vehicleFirstUse": "2020-02-16T00:00:00Z",
+      "vehicleLastUse": "2020-02-16T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 247,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 284000,
+      "vehicleOdometerEndKm": 285000,
+      "vehicleFirstUse": "2020-02-17T00:00:00Z",
+      "vehicleLastUse": "2020-02-17T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 248,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 285000,
+      "vehicleOdometerEndKm": 285000,
+      "vehicleFirstUse": "2020-02-18T00:00:00Z",
+      "vehicleLastUse": "2020-02-18T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 249,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 285000,
+      "vehicleOdometerEndKm": 285000,
+      "vehicleFirstUse": "2020-02-19T00:00:00Z",
+      "vehicleLastUse": "2020-02-19T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 250,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 285000,
+      "vehicleOdometerEndKm": 285000,
+      "vehicleFirstUse": "2020-02-20T00:00:00Z",
+      "vehicleLastUse": "2020-02-20T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 251,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 177000,
+      "vehicleOdometerEndKm": 177000,
+      "vehicleFirstUse": "2020-02-21T00:00:00Z",
+      "vehicleLastUse": "2020-02-21T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 252,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 177000,
+      "vehicleOdometerEndKm": 178000,
+      "vehicleFirstUse": "2020-02-22T00:00:00Z",
+      "vehicleLastUse": "2020-02-22T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 253,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 178000,
+      "vehicleOdometerEndKm": 178000,
+      "vehicleFirstUse": "2020-02-23T00:00:00Z",
+      "vehicleLastUse": "2020-02-23T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 254,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 178000,
+      "vehicleOdometerEndKm": 178000,
+      "vehicleFirstUse": "2020-02-24T00:00:00Z",
+      "vehicleLastUse": "2020-02-24T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 255,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 178000,
+      "vehicleOdometerEndKm": 178000,
+      "vehicleFirstUse": "2020-02-25T00:00:00Z",
+      "vehicleLastUse": "2020-02-25T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 256,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 178000,
+      "vehicleOdometerEndKm": 178000,
+      "vehicleFirstUse": "2020-02-26T00:00:00Z",
+      "vehicleLastUse": "2020-02-26T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 257,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 178000,
+      "vehicleOdometerEndKm": 178000,
+      "vehicleFirstUse": "2020-02-27T00:00:00Z",
+      "vehicleLastUse": "2020-02-27T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 258,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 178000,
+      "vehicleOdometerEndKm": 178000,
+      "vehicleFirstUse": "2020-02-28T00:00:00Z",
+      "vehicleLastUse": "2020-02-28T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 259,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 178000,
+      "vehicleOdometerEndKm": 178000,
+      "vehicleFirstUse": "2020-02-29T00:00:00Z",
+      "vehicleLastUse": "2020-02-29T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 260,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 178000,
+      "vehicleOdometerEndKm": 178000,
+      "vehicleFirstUse": "2020-03-01T00:00:00Z",
+      "vehicleLastUse": "2020-03-01T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 261,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 178000,
+      "vehicleOdometerEndKm": 179000,
+      "vehicleFirstUse": "2020-03-02T00:00:00Z",
+      "vehicleLastUse": "2020-03-02T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 262,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 179000,
+      "vehicleOdometerEndKm": 179000,
+      "vehicleFirstUse": "2020-03-03T00:00:00Z",
+      "vehicleLastUse": "2020-03-03T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 263,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 179000,
+      "vehicleOdometerEndKm": 179000,
+      "vehicleFirstUse": "2020-03-04T00:00:00Z",
+      "vehicleLastUse": "2020-03-04T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 264,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 179000,
+      "vehicleOdometerEndKm": 179000,
+      "vehicleFirstUse": "2020-03-05T00:00:00Z",
+      "vehicleLastUse": "2020-03-05T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 265,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 179000,
+      "vehicleOdometerEndKm": 179000,
+      "vehicleFirstUse": "2020-03-06T00:00:00Z",
+      "vehicleLastUse": "2020-03-06T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 266,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 179000,
+      "vehicleOdometerEndKm": 179000,
+      "vehicleFirstUse": "2020-03-07T00:00:00Z",
+      "vehicleLastUse": "2020-03-07T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 267,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 179000,
+      "vehicleOdometerEndKm": 179000,
+      "vehicleFirstUse": "2020-03-08T00:00:00Z",
+      "vehicleLastUse": "2020-03-08T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 268,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 179000,
+      "vehicleOdometerEndKm": 179000,
+      "vehicleFirstUse": "2020-03-09T00:00:00Z",
+      "vehicleLastUse": "2020-03-09T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 269,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 179000,
+      "vehicleOdometerEndKm": 179000,
+      "vehicleFirstUse": "2020-03-10T00:00:00Z",
+      "vehicleLastUse": "2020-03-10T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 270,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 179000,
+      "vehicleOdometerEndKm": 179000,
+      "vehicleFirstUse": "2020-03-11T00:00:00Z",
+      "vehicleLastUse": "2020-03-11T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 271,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 179000,
+      "vehicleOdometerEndKm": 180000,
+      "vehicleFirstUse": "2020-03-12T00:00:00Z",
+      "vehicleLastUse": "2020-03-12T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 272,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 180000,
+      "vehicleOdometerEndKm": 180000,
+      "vehicleFirstUse": "2020-03-13T00:00:00Z",
+      "vehicleLastUse": "2020-03-13T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 273,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 180000,
+      "vehicleOdometerEndKm": 180000,
+      "vehicleFirstUse": "2020-03-14T00:00:00Z",
+      "vehicleLastUse": "2020-03-14T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 274,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 180000,
+      "vehicleOdometerEndKm": 180000,
+      "vehicleFirstUse": "2020-03-15T00:00:00Z",
+      "vehicleLastUse": "2020-03-15T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 275,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 180000,
+      "vehicleOdometerEndKm": 180000,
+      "vehicleFirstUse": "2020-03-16T00:00:00Z",
+      "vehicleLastUse": "2020-03-16T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 276,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 180000,
+      "vehicleOdometerEndKm": 180000,
+      "vehicleFirstUse": "2020-03-17T00:00:00Z",
+      "vehicleLastUse": "2020-03-17T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 277,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 180000,
+      "vehicleOdometerEndKm": 180000,
+      "vehicleFirstUse": "2020-03-18T00:00:00Z",
+      "vehicleLastUse": "2020-03-18T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 278,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 180000,
+      "vehicleOdometerEndKm": 180000,
+      "vehicleFirstUse": "2020-03-19T00:00:00Z",
+      "vehicleLastUse": "2020-03-19T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 279,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 180000,
+      "vehicleOdometerEndKm": 180000,
+      "vehicleFirstUse": "2020-03-20T00:00:00Z",
+      "vehicleLastUse": "2020-03-20T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 280,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 180000,
+      "vehicleOdometerEndKm": 180000,
+      "vehicleFirstUse": "2020-03-21T00:00:00Z",
+      "vehicleLastUse": "2020-03-21T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 281,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 180000,
+      "vehicleOdometerEndKm": 181000,
+      "vehicleFirstUse": "2020-03-22T00:00:00Z",
+      "vehicleLastUse": "2020-03-22T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 282,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 181000,
+      "vehicleOdometerEndKm": 181000,
+      "vehicleFirstUse": "2020-03-23T00:00:00Z",
+      "vehicleLastUse": "2020-03-23T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 283,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 181000,
+      "vehicleOdometerEndKm": 181000,
+      "vehicleFirstUse": "2020-03-24T00:00:00Z",
+      "vehicleLastUse": "2020-03-24T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 284,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 181000,
+      "vehicleOdometerEndKm": 181000,
+      "vehicleFirstUse": "2020-03-25T00:00:00Z",
+      "vehicleLastUse": "2020-03-25T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 285,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 181000,
+      "vehicleOdometerEndKm": 181000,
+      "vehicleFirstUse": "2020-03-26T00:00:00Z",
+      "vehicleLastUse": "2020-03-26T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 286,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 181000,
+      "vehicleOdometerEndKm": 181000,
+      "vehicleFirstUse": "2020-03-27T00:00:00Z",
+      "vehicleLastUse": "2020-03-27T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 287,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 181000,
+      "vehicleOdometerEndKm": 181000,
+      "vehicleFirstUse": "2020-03-28T00:00:00Z",
+      "vehicleLastUse": "2020-03-28T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 288,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 181000,
+      "vehicleOdometerEndKm": 181000,
+      "vehicleFirstUse": "2020-03-29T00:00:00Z",
+      "vehicleLastUse": "2020-03-29T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 289,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 181000,
+      "vehicleOdometerEndKm": 181000,
+      "vehicleFirstUse": "2020-03-30T00:00:00Z",
+      "vehicleLastUse": "2020-03-30T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 290,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 181000,
+      "vehicleOdometerEndKm": 181000,
+      "vehicleFirstUse": "2020-03-31T00:00:00Z",
+      "vehicleLastUse": "2020-03-31T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 291,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 181000,
+      "vehicleOdometerEndKm": 182000,
+      "vehicleFirstUse": "2020-04-01T00:00:00Z",
+      "vehicleLastUse": "2020-04-01T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 292,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 182000,
+      "vehicleOdometerEndKm": 182000,
+      "vehicleFirstUse": "2020-04-02T00:00:00Z",
+      "vehicleLastUse": "2020-04-02T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 293,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 182000,
+      "vehicleOdometerEndKm": 182000,
+      "vehicleFirstUse": "2020-04-03T00:00:00Z",
+      "vehicleLastUse": "2020-04-03T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 294,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 182000,
+      "vehicleOdometerEndKm": 182000,
+      "vehicleFirstUse": "2020-04-04T00:00:00Z",
+      "vehicleLastUse": "2020-04-04T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 295,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 182000,
+      "vehicleOdometerEndKm": 182000,
+      "vehicleFirstUse": "2020-04-05T00:00:00Z",
+      "vehicleLastUse": "2020-04-05T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 296,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 182000,
+      "vehicleOdometerEndKm": 182000,
+      "vehicleFirstUse": "2020-04-06T00:00:00Z",
+      "vehicleLastUse": "2020-04-06T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 297,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 182000,
+      "vehicleOdometerEndKm": 182000,
+      "vehicleFirstUse": "2020-04-07T00:00:00Z",
+      "vehicleLastUse": "2020-04-07T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 298,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 109000,
+      "vehicleOdometerEndKm": 109000,
+      "vehicleFirstUse": "2020-04-08T00:00:00Z",
+      "vehicleLastUse": "2020-04-08T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 299,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 182000,
+      "vehicleOdometerEndKm": 182000,
+      "vehicleFirstUse": "2020-04-09T00:00:00Z",
+      "vehicleLastUse": "2020-04-09T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 300,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 182000,
+      "vehicleOdometerEndKm": 182000,
+      "vehicleFirstUse": "2020-04-10T00:00:00Z",
+      "vehicleLastUse": "2020-04-10T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 301,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 182000,
+      "vehicleOdometerEndKm": 182000,
+      "vehicleFirstUse": "2020-04-11T00:00:00Z",
+      "vehicleLastUse": "2020-04-11T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 302,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 183000,
+      "vehicleOdometerEndKm": 183000,
+      "vehicleFirstUse": "2020-04-12T00:00:00Z",
+      "vehicleLastUse": "2020-04-12T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 303,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 45000,
+      "vehicleOdometerEndKm": 45000,
+      "vehicleFirstUse": "2020-04-13T00:00:00Z",
+      "vehicleLastUse": "2020-04-13T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 304,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 45000,
+      "vehicleOdometerEndKm": 45000,
+      "vehicleFirstUse": "2020-04-14T00:00:00Z",
+      "vehicleLastUse": "2020-04-14T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 305,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 183000,
+      "vehicleOdometerEndKm": 183000,
+      "vehicleFirstUse": "2020-04-15T00:00:00Z",
+      "vehicleLastUse": "2020-04-15T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 306,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 183000,
+      "vehicleOdometerEndKm": 183000,
+      "vehicleFirstUse": "2020-04-16T00:00:00Z",
+      "vehicleLastUse": "2020-04-16T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 307,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 183000,
+      "vehicleOdometerEndKm": 183000,
+      "vehicleFirstUse": "2020-04-17T00:00:00Z",
+      "vehicleLastUse": "2020-04-17T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 308,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 183000,
+      "vehicleOdometerEndKm": 183000,
+      "vehicleFirstUse": "2020-04-18T00:00:00Z",
+      "vehicleLastUse": "2020-04-18T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 309,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 183000,
+      "vehicleOdometerEndKm": 183000,
+      "vehicleFirstUse": "2020-04-19T00:00:00Z",
+      "vehicleLastUse": "2020-04-19T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 310,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 183000,
+      "vehicleOdometerEndKm": 183000,
+      "vehicleFirstUse": "2020-04-20T00:00:00Z",
+      "vehicleLastUse": "2020-04-20T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 311,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 183000,
+      "vehicleOdometerEndKm": 183000,
+      "vehicleFirstUse": "2020-04-21T00:00:00Z",
+      "vehicleLastUse": "2020-04-21T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 312,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 183000,
+      "vehicleOdometerEndKm": 184000,
+      "vehicleFirstUse": "2020-04-22T00:00:00Z",
+      "vehicleLastUse": "2020-04-22T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 313,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 184000,
+      "vehicleOdometerEndKm": 184000,
+      "vehicleFirstUse": "2020-04-23T00:00:00Z",
+      "vehicleLastUse": "2020-04-23T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 314,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 184000,
+      "vehicleOdometerEndKm": 184000,
+      "vehicleFirstUse": "2020-04-24T00:00:00Z",
+      "vehicleLastUse": "2020-04-24T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 315,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 184000,
+      "vehicleOdometerEndKm": 184000,
+      "vehicleFirstUse": "2020-04-25T00:00:00Z",
+      "vehicleLastUse": "2020-04-25T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 316,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 184000,
+      "vehicleOdometerEndKm": 184000,
+      "vehicleFirstUse": "2020-04-26T00:00:00Z",
+      "vehicleLastUse": "2020-04-26T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 317,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 185000,
+      "vehicleOdometerEndKm": 185000,
+      "vehicleFirstUse": "2020-04-27T00:00:00Z",
+      "vehicleLastUse": "2020-04-27T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 318,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 185000,
+      "vehicleOdometerEndKm": 185000,
+      "vehicleFirstUse": "2020-04-28T00:00:00Z",
+      "vehicleLastUse": "2020-04-28T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 319,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 185000,
+      "vehicleOdometerEndKm": 185000,
+      "vehicleFirstUse": "2020-04-29T00:00:00Z",
+      "vehicleLastUse": "2020-04-29T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 320,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 185000,
+      "vehicleOdometerEndKm": 185000,
+      "vehicleFirstUse": "2020-04-30T00:00:00Z",
+      "vehicleLastUse": "2020-04-30T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 321,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 185000,
+      "vehicleOdometerEndKm": 185000,
+      "vehicleFirstUse": "2020-05-01T00:00:00Z",
+      "vehicleLastUse": "2020-05-01T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 322,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 185000,
+      "vehicleOdometerEndKm": 186000,
+      "vehicleFirstUse": "2020-05-02T00:00:00Z",
+      "vehicleLastUse": "2020-05-02T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 323,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 186000,
+      "vehicleOdometerEndKm": 186000,
+      "vehicleFirstUse": "2020-05-03T00:00:00Z",
+      "vehicleLastUse": "2020-05-03T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 324,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 186000,
+      "vehicleOdometerEndKm": 186000,
+      "vehicleFirstUse": "2020-05-04T00:00:00Z",
+      "vehicleLastUse": "2020-05-04T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 325,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 186000,
+      "vehicleOdometerEndKm": 186000,
+      "vehicleFirstUse": "2020-05-05T00:00:00Z",
+      "vehicleLastUse": "2020-05-05T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 326,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 186000,
+      "vehicleOdometerEndKm": 186000,
+      "vehicleFirstUse": "2020-05-06T00:00:00Z",
+      "vehicleLastUse": "2020-05-06T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 327,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 186000,
+      "vehicleOdometerEndKm": 186000,
+      "vehicleFirstUse": "2020-05-07T00:00:00Z",
+      "vehicleLastUse": "2020-05-07T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 328,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 186000,
+      "vehicleOdometerEndKm": 186000,
+      "vehicleFirstUse": "2020-05-08T00:00:00Z",
+      "vehicleLastUse": "2020-05-08T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 329,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 186000,
+      "vehicleOdometerEndKm": 186000,
+      "vehicleFirstUse": "2020-05-09T00:00:00Z",
+      "vehicleLastUse": "2020-05-09T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 330,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 186000,
+      "vehicleOdometerEndKm": 186000,
+      "vehicleFirstUse": "2020-05-10T00:00:00Z",
+      "vehicleLastUse": "2020-05-10T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 331,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 186000,
+      "vehicleOdometerEndKm": 186000,
+      "vehicleFirstUse": "2020-05-11T00:00:00Z",
+      "vehicleLastUse": "2020-05-11T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 332,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 186000,
+      "vehicleOdometerEndKm": 187000,
+      "vehicleFirstUse": "2020-05-12T00:00:00Z",
+      "vehicleLastUse": "2020-05-12T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 333,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 187000,
+      "vehicleOdometerEndKm": 187000,
+      "vehicleFirstUse": "2020-05-13T00:00:00Z",
+      "vehicleLastUse": "2020-05-13T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 334,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 187000,
+      "vehicleOdometerEndKm": 187000,
+      "vehicleFirstUse": "2020-05-14T00:00:00Z",
+      "vehicleLastUse": "2020-05-14T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 335,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 187000,
+      "vehicleOdometerEndKm": 187000,
+      "vehicleFirstUse": "2020-05-15T00:00:00Z",
+      "vehicleLastUse": "2020-05-15T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 336,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 187000,
+      "vehicleOdometerEndKm": 187000,
+      "vehicleFirstUse": "2020-05-16T00:00:00Z",
+      "vehicleLastUse": "2020-05-16T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 337,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 187000,
+      "vehicleOdometerEndKm": 187000,
+      "vehicleFirstUse": "2020-05-17T00:00:00Z",
+      "vehicleLastUse": "2020-05-17T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 338,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 187000,
+      "vehicleOdometerEndKm": 187000,
+      "vehicleFirstUse": "2020-05-18T00:00:00Z",
+      "vehicleLastUse": "2020-05-18T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 339,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 187000,
+      "vehicleOdometerEndKm": 187000,
+      "vehicleFirstUse": "2020-05-19T00:00:00Z",
+      "vehicleLastUse": "2020-05-19T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 340,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 187000,
+      "vehicleOdometerEndKm": 187000,
+      "vehicleFirstUse": "2020-05-20T00:00:00Z",
+      "vehicleLastUse": "2020-05-20T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 341,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 187000,
+      "vehicleOdometerEndKm": 188000,
+      "vehicleFirstUse": "2020-05-21T00:00:00Z",
+      "vehicleLastUse": "2020-05-21T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 342,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 188000,
+      "vehicleOdometerEndKm": 188000,
+      "vehicleFirstUse": "2020-05-22T00:00:00Z",
+      "vehicleLastUse": "2020-05-22T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 343,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 188000,
+      "vehicleOdometerEndKm": 188000,
+      "vehicleFirstUse": "2020-05-23T00:00:00Z",
+      "vehicleLastUse": "2020-05-23T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 344,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 188000,
+      "vehicleOdometerEndKm": 188000,
+      "vehicleFirstUse": "2020-05-24T00:00:00Z",
+      "vehicleLastUse": "2020-05-24T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 345,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 188000,
+      "vehicleOdometerEndKm": 188000,
+      "vehicleFirstUse": "2020-05-25T00:00:00Z",
+      "vehicleLastUse": "2020-05-25T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 346,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 188000,
+      "vehicleOdometerEndKm": 188000,
+      "vehicleFirstUse": "2020-05-26T00:00:00Z",
+      "vehicleLastUse": "2020-05-26T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 347,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 188000,
+      "vehicleOdometerEndKm": 188000,
+      "vehicleFirstUse": "2020-05-27T00:00:00Z",
+      "vehicleLastUse": "2020-05-27T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 348,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 188000,
+      "vehicleOdometerEndKm": 188000,
+      "vehicleFirstUse": "2020-05-28T00:00:00Z",
+      "vehicleLastUse": "2020-05-28T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 349,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 188000,
+      "vehicleOdometerEndKm": 188000,
+      "vehicleFirstUse": "2020-05-29T00:00:00Z",
+      "vehicleLastUse": "2020-05-29T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 350,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 188000,
+      "vehicleOdometerEndKm": 188000,
+      "vehicleFirstUse": "2020-05-30T00:00:00Z",
+      "vehicleLastUse": "2020-05-30T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 351,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 188000,
+      "vehicleOdometerEndKm": 189000,
+      "vehicleFirstUse": "2020-05-31T00:00:00Z",
+      "vehicleLastUse": "2020-05-31T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 352,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 189000,
+      "vehicleOdometerEndKm": 189000,
+      "vehicleFirstUse": "2020-06-01T00:00:00Z",
+      "vehicleLastUse": "2020-06-01T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 353,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 189000,
+      "vehicleOdometerEndKm": 189000,
+      "vehicleFirstUse": "2020-06-02T00:00:00Z",
+      "vehicleLastUse": "2020-06-02T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 354,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 189000,
+      "vehicleOdometerEndKm": 189000,
+      "vehicleFirstUse": "2020-06-03T00:00:00Z",
+      "vehicleLastUse": "2020-06-03T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 355,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 189000,
+      "vehicleOdometerEndKm": 189000,
+      "vehicleFirstUse": "2020-06-04T00:00:00Z",
+      "vehicleLastUse": "2020-06-04T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 356,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 189000,
+      "vehicleOdometerEndKm": 189000,
+      "vehicleFirstUse": "2020-06-05T00:00:00Z",
+      "vehicleLastUse": "2020-06-05T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 357,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 189000,
+      "vehicleOdometerEndKm": 189000,
+      "vehicleFirstUse": "2020-06-06T00:00:00Z",
+      "vehicleLastUse": "2020-06-06T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 358,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 189000,
+      "vehicleOdometerEndKm": 189000,
+      "vehicleFirstUse": "2020-06-07T00:00:00Z",
+      "vehicleLastUse": "2020-06-07T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 359,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 189000,
+      "vehicleOdometerEndKm": 189000,
+      "vehicleFirstUse": "2020-06-08T00:00:00Z",
+      "vehicleLastUse": "2020-06-08T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 360,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 189000,
+      "vehicleOdometerEndKm": 190000,
+      "vehicleFirstUse": "2020-06-09T00:00:00Z",
+      "vehicleLastUse": "2020-06-09T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 361,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 190000,
+      "vehicleOdometerEndKm": 190000,
+      "vehicleFirstUse": "2020-06-10T00:00:00Z",
+      "vehicleLastUse": "2020-06-10T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 362,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 190000,
+      "vehicleOdometerEndKm": 190000,
+      "vehicleFirstUse": "2020-06-11T00:00:00Z",
+      "vehicleLastUse": "2020-06-11T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 363,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 190000,
+      "vehicleOdometerEndKm": 190000,
+      "vehicleFirstUse": "2020-06-12T00:00:00Z",
+      "vehicleLastUse": "2020-06-12T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 364,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 190000,
+      "vehicleOdometerEndKm": 190000,
+      "vehicleFirstUse": "2020-06-13T00:00:00Z",
+      "vehicleLastUse": "2020-06-13T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 365,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 190000,
+      "vehicleOdometerEndKm": 190000,
+      "vehicleFirstUse": "2020-06-14T00:00:00Z",
+      "vehicleLastUse": "2020-06-14T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 366,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 112000,
+      "vehicleOdometerEndKm": 112000,
+      "vehicleFirstUse": "2020-06-15T00:00:00Z",
+      "vehicleLastUse": "2020-06-15T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 367,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 112000,
+      "vehicleOdometerEndKm": 112000,
+      "vehicleFirstUse": "2020-06-16T00:00:00Z",
+      "vehicleLastUse": "2020-06-16T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 368,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 190000,
+      "vehicleOdometerEndKm": 190000,
+      "vehicleFirstUse": "2020-06-17T00:00:00Z",
+      "vehicleLastUse": "2020-06-17T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 369,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 192000,
+      "vehicleOdometerEndKm": 192000,
+      "vehicleFirstUse": "2020-06-18T00:00:00Z",
+      "vehicleLastUse": "2020-06-18T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 370,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 192000,
+      "vehicleOdometerEndKm": 192000,
+      "vehicleFirstUse": "2020-06-19T00:00:00Z",
+      "vehicleLastUse": "2020-06-19T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 371,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 192000,
+      "vehicleOdometerEndKm": 192000,
+      "vehicleFirstUse": "2020-06-20T00:00:00Z",
+      "vehicleLastUse": "2020-06-20T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 372,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 192000,
+      "vehicleOdometerEndKm": 192000,
+      "vehicleFirstUse": "2020-06-21T00:00:00Z",
+      "vehicleLastUse": "2020-06-21T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 373,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 192000,
+      "vehicleOdometerEndKm": 192000,
+      "vehicleFirstUse": "2020-06-22T00:00:00Z",
+      "vehicleLastUse": "2020-06-22T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 374,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 192000,
+      "vehicleOdometerEndKm": 192000,
+      "vehicleFirstUse": "2020-06-23T00:00:00Z",
+      "vehicleLastUse": "2020-06-23T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 375,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 192000,
+      "vehicleOdometerEndKm": 192000,
+      "vehicleFirstUse": "2020-06-24T00:00:00Z",
+      "vehicleLastUse": "2020-06-24T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 376,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 192000,
+      "vehicleOdometerEndKm": 192000,
+      "vehicleFirstUse": "2020-06-25T00:00:00Z",
+      "vehicleLastUse": "2020-06-25T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 377,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 192000,
+      "vehicleOdometerEndKm": 192000,
+      "vehicleFirstUse": "2020-06-26T00:00:00Z",
+      "vehicleLastUse": "2020-06-26T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 378,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 192000,
+      "vehicleOdometerEndKm": 193000,
+      "vehicleFirstUse": "2020-06-27T00:00:00Z",
+      "vehicleLastUse": "2020-06-27T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 379,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 193000,
+      "vehicleOdometerEndKm": 193000,
+      "vehicleFirstUse": "2020-06-28T00:00:00Z",
+      "vehicleLastUse": "2020-06-28T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 380,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 193000,
+      "vehicleOdometerEndKm": 193000,
+      "vehicleFirstUse": "2020-06-29T00:00:00Z",
+      "vehicleLastUse": "2020-06-29T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 381,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 193000,
+      "vehicleOdometerEndKm": 193000,
+      "vehicleFirstUse": "2020-06-30T00:00:00Z",
+      "vehicleLastUse": "2020-06-30T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 382,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 193000,
+      "vehicleOdometerEndKm": 193000,
+      "vehicleFirstUse": "2020-07-01T00:00:00Z",
+      "vehicleLastUse": "2020-07-01T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 383,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 193000,
+      "vehicleOdometerEndKm": 193000,
+      "vehicleFirstUse": "2020-07-02T00:00:00Z",
+      "vehicleLastUse": "2020-07-02T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 384,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 193000,
+      "vehicleOdometerEndKm": 193000,
+      "vehicleFirstUse": "2020-07-03T00:00:00Z",
+      "vehicleLastUse": "2020-07-03T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 385,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 193000,
+      "vehicleOdometerEndKm": 193000,
+      "vehicleFirstUse": "2020-07-04T00:00:00Z",
+      "vehicleLastUse": "2020-07-04T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 386,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 193000,
+      "vehicleOdometerEndKm": 193000,
+      "vehicleFirstUse": "2020-07-05T00:00:00Z",
+      "vehicleLastUse": "2020-07-05T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 387,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 193000,
+      "vehicleOdometerEndKm": 193000,
+      "vehicleFirstUse": "2020-07-06T00:00:00Z",
+      "vehicleLastUse": "2020-07-06T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 388,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 193000,
+      "vehicleOdometerEndKm": 194000,
+      "vehicleFirstUse": "2020-07-07T00:00:00Z",
+      "vehicleLastUse": "2020-07-07T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 389,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 113000,
+      "vehicleOdometerEndKm": 113000,
+      "vehicleFirstUse": "2020-07-08T00:00:00Z",
+      "vehicleLastUse": "2020-07-08T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 390,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 113000,
+      "vehicleOdometerEndKm": 113000,
+      "vehicleFirstUse": "2020-07-09T00:00:00Z",
+      "vehicleLastUse": "2020-07-09T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 391,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 194000,
+      "vehicleOdometerEndKm": 194000,
+      "vehicleFirstUse": "2020-07-10T00:00:00Z",
+      "vehicleLastUse": "2020-07-10T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 392,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 194000,
+      "vehicleOdometerEndKm": 194000,
+      "vehicleFirstUse": "2020-07-11T00:00:00Z",
+      "vehicleLastUse": "2020-07-11T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 393,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 194000,
+      "vehicleOdometerEndKm": 194000,
+      "vehicleFirstUse": "2020-07-12T00:00:00Z",
+      "vehicleLastUse": "2020-07-12T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 394,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 194000,
+      "vehicleOdometerEndKm": 194000,
+      "vehicleFirstUse": "2020-07-13T00:00:00Z",
+      "vehicleLastUse": "2020-07-13T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 395,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 194000,
+      "vehicleOdometerEndKm": 194000,
+      "vehicleFirstUse": "2020-07-14T00:00:00Z",
+      "vehicleLastUse": "2020-07-14T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 396,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 194000,
+      "vehicleOdometerEndKm": 194000,
+      "vehicleFirstUse": "2020-07-15T00:00:00Z",
+      "vehicleLastUse": "2020-07-15T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 397,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 194000,
+      "vehicleOdometerEndKm": 194000,
+      "vehicleFirstUse": "2020-07-16T00:00:00Z",
+      "vehicleLastUse": "2020-07-16T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 398,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 194000,
+      "vehicleOdometerEndKm": 194000,
+      "vehicleFirstUse": "2020-07-17T00:00:00Z",
+      "vehicleLastUse": "2020-07-17T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 399,
+        "length": 2
+      }
+    },
+    {
+      "vehicleOdometerBeginKm": 194000,
+      "vehicleOdometerEndKm": 195000,
+      "vehicleFirstUse": "2020-07-18T00:00:00Z",
+      "vehicleLastUse": "2020-07-18T23:59:59Z",
+      "vehicleRegistration": {
+        "nation": "FINLAND",
+        "number": {
+          "encoding": "ISO_8859_1",
+          "length": 13,
+          "value": "*************"
+        }
+      },
+      "vuDataBlockCounter": {
+        "value": 400,
+        "length": 2
+      }
+    }
+  ],
+  "rawData": "AB8C+bgC+bheC+EAXg0yfxIBKioqKioqKioqKioqKgQBAvm4Avm4Xg0ygF4Og/8SASoqKioqKioqKioqKioEAgL5uAL5uF4OhABeD9V/EgEqKioqKioqKioqKioqBAMC+bgC+bheD9WAXhEm/xIBKioqKioqKioqKioqKgQEAvm4Avm4XhEnAF4SeH8SASoqKioqKioqKioqKioEBQL5uAL5uF4SeIBeE8n/EgEqKioqKioqKioqKioqBAYC+bgC+bheE8oAXhUbfxIBKioqKioqKioqKioqKgQHAvm4Avm4XhUbgF4WbP8SASoqKioqKioqKioqKioECAL5uAL5uF4WbQBeF75/EgEqKioqKioqKioqKioqBAkC+bgC+bheF76AXhkP/xIBKioqKioqKioqKioqKgQQAvm4Av2gXhkQAF4aYX8SASoqKioqKioqKioqKioEEQL9oAL9oF4aYYBeG7L/EgEqKioqKioqKioqKioqBBIC/aAC/aBeG7MAXh0EfxIBKioqKioqKioqKioqKgQTAv2gAv2gXh0EgF4eVf8SASoqKioqKioqKioqKioEFAL9oAL9oF4eVgBeH6d/EgEqKioqKioqKioqKioqBBUC/aAC/aBeH6eAXiD4/xIBKioqKioqKioqKioqKgQWAv2gAv2gXiD5AF4iSn8SASoqKioqKioqKioqKioEFwL9oAL9oF4iSoBeI5v/EgEqKioqKioqKioqKioqBBgC/aAC/aBeI5wAXiTtfxIBKioqKioqKioqKioqKgQZAv2gAv2gXiTtgF4mPv8SASoqKioqKioqKioqKioEIAL9oAMBiF4mPwBeJ5B/EgEqKioqKioqKioqKioqBCEDAYgDAYheJ5CAXijh/xIBKioqKioqKioqKioqKgQiAwGIAwGIXijiAF4qM38SASoqKioqKioqKioqKioEIwMBiAMBiF4qM4BeK4T/EgEqKioqKioqKioqKioqBCQDAYgDAYheK4UAXizWfxIBKioqKioqKioqKioqKgQlAwGIAwGIXizWgF4uJ/8SASoqKioqKioqKioqKioEJgMBiAMBiF4uKABeL3l/EgEqKioqKioqKioqKioqBCcDAYgDAYheL3mAXjDK/xIBKioqKioqKioqKioqKgQoAwGIAwGIXjDLAF4yHH8SASoqKioqKioqKioqKioEKQMBiAMBiF4yHIBeM23/EgEqKioqKioqKioqKioqBDADAYgDBXBeM24AXjS/fxIBKioqKioqKioqKioqKgQxBKdo//8oXjS/gF42EP8SASoqKioqKioqKioqKioEMgRReARReF42EQBeN2J/EgEqKioqKioqKioqKioqAjMEUXgEUXheN2KAXjiz/xIBKioqKioqKioqKioqKgI0BFF4BFF4Xji0AF46BX8SASoqKioqKioqKioqKioCNQRReARReF46BYBeO1b/EgEqKioqKioqKioqKioqAjYEUXgEUXheO1cAXjyofxIBKioqKioqKioqKioqKgI3BFF4BFF4XjyogF49+f8SASoqKioqKioqKioqKioCOARVYARVYF49+gBeP0t/EgEqKioqKioqKioqKioqAjkEVWAEVWBeP0uAXkCc/xIBKioqKioqKioqKioqKgJABFVgBFVgXkCdAF5B7n8SASoqKioqKioqKioqKioCQQRVYARVYF5B7oBeQz//EgEqKioqKioqKioqKioqAkIEVWAEVWBeQ0AAXkSRfxIBKioqKioqKioqKioqKgJDBFVgBFVgXkSRgF5F4v8SASoqKioqKioqKioqKioCRARVYARVYF5F4wBeRzR/EgEqKioqKioqKioqKioqAkUEVWAEVWBeRzSAXkiF/xIBKioqKioqKioqKioqKgJGBFVgBFVgXkiGAF5J138SASoqKioqKioqKioqKioCRwRVYARZSF5J14BeSyj/EgEqKioqKioqKioqKioqAkgEWUgEWUheSykAXkx6fxIBKioqKioqKioqKioqKgJJBFlIBFlIXkx6gF5Ny/8SASoqKioqKioqKioqKioCUARZSARZSF5NzABeTx1/EgEqKioqKioqKioqKioqAlECs2gCs2heTx2AXlBu/xIBKioqKioqKioqKioqKgJSArNoArdQXlBvAF5RwH8SASoqKioqKioqKioqKioCUwK3UAK3UF5RwIBeUxH/EgEqKioqKioqKioqKioqAlQCt1ACt1BeUxIAXlRjfxIBKioqKioqKioqKioqKgJVArdQArdQXlRjgF5VtP8SASoqKioqKioqKioqKioCVgK3UAK3UF5VtQBeVwZ/EgEqKioqKioqKioqKioqAlcCt1ACt1BeVwaAXlhX/xIBKioqKioqKioqKioqKgJYArdQArdQXlhYAF5ZqX8SASoqKioqKioqKioqKioCWQK3UAK3UF5ZqYBeWvr/EgEqKioqKioqKioqKioqAmACt1ACt1BeWvsAXlxMfxIBKioqKioqKioqKioqKgJhArdQArs4XlxMgF5dnf8SASoqKioqKioqKioqKioCYgK7OAK7OF5dngBeXu9/EgEqKioqKioqKioqKioqAmMCuzgCuzheXu+AXmBA/xIBKioqKioqKioqKioqKgJkArs4Ars4XmBBAF5hkn8SASoqKioqKioqKioqKioCZQK7OAK7OF5hkoBeYuP/EgEqKioqKioqKioqKioqAmYCuzgCuzheYuQAXmQ1fxIBKioqKioqKioqKioqKgJnArs4Ars4XmQ1gF5lhv8SASoqKioqKioqKioqKioCaAK7OAK7OF5lhwBeZth/EgEqKioqKioqKioqKioqAmkCuzgCuzheZtiAXmgp/xIBKioqKioqKioqKioqKgJwArs4Ars4XmgqAF5pe38SASoqKioqKioqKioqKioCcQK7OAK/IF5pe4Beasz/EgEqKioqKioqKioqKioqAnICvyACvyBeas0AXmwefxIBKioqKioqKioqKioqKgJzAr8gAr8gXmwegF5tb/8SASoqKioqKioqKioqKioCdAK/IAK/IF5tcABebsF/EgEqKioqKioqKioqKioqAnUCvyACvyBebsGAXnAS/xIBKioqKioqKioqKioqKgJ2Ar8gAr8gXnATAF5xZH8SASoqKioqKioqKioqKioCdwK/IAK/IF5xZIBecrX/EgEqKioqKioqKioqKioqAngCvyACvyBecrYAXnQHfxIBKioqKioqKioqKioqKgJ5Ar8gAr8gXnQHgF51WP8SASoqKioqKioqKioqKioCgAK/IAK/IF51WQBedqp/EgEqKioqKioqKioqKioqAoECvyACwwhedqqAXnf7/xIBKioqKioqKioqKioqKgKCAsMIAsMIXnf8AF55TX8SASoqKioqKioqKioqKioCgwLDCALDCF55TYBeep7/EgEqKioqKioqKioqKioqAoQCwwgCwwheep8AXnvwfxIBKioqKioqKioqKioqKgKFAsMIAsMIXnvwgF59Qf8SASoqKioqKioqKioqKioChgLDCALDCF59QgBefpN/EgEqKioqKioqKioqKioqAocCwwgCwwhefpOAXn/k/xIBKioqKioqKioqKioqKgKIAsMIAsMIXn/lAF6BNn8SASoqKioqKioqKioqKioCiQLDCALDCF6BNoBegof/EgEqKioqKioqKioqKioqApACwwgCwwhegogAXoPZfxIBKioqKioqKioqKioqKgKRAsMIAsbwXoPZgF6FKv8SASoqKioqKioqKioqKioCkgLG8ALG8F6FKwBehnx/EgEqKioqKioqKioqKioqApMCxvACxvBehnyAXofN/xIBKioqKioqKioqKioqKgKUAsbwAsbwXofOAF6JH38SASoqKioqKioqKioqKioClQLG8ALG8F6JH4BeinD/EgEqKioqKioqKioqKioqApYCxvACxvBeinEAXovCfxIBKioqKioqKioqKioqKgKXAsbwAsbwXovCgF6NE/8SASoqKioqKioqKioqKioCmAGpyAGpyF6NFABejmV/EgEqKioqKioqKioqKioqApkCxvACxvBejmWAXo+2/xIBKioqKioqKioqKioqKgMAAsbwAsbwXo+3AF6RCH8SASoqKioqKioqKioqKioDAQLG8ALG8F6RCIBekln/EgEqKioqKioqKioqKioqAwICytgCythekloAXpOrfxIBKioqKioqKioqKioqKgMDAK/IAK/IXpOrgF6U/P8SASoqKioqKioqKioqKioDBACvyACvyF6U/QBelk5/EgEqKioqKioqKioqKioqAwUCytgCythelk6AXpef/xIBKioqKioqKioqKioqKgMGAsrYAsrYXpegAF6Y8X8SASoqKioqKioqKioqKioDBwLK2ALK2F6Y8YBemkL/EgEqKioqKioqKioqKioqAwgCytgCythemkMAXpuUfxIBKioqKioqKioqKioqKgMJAsrYAsrYXpuUgF6c5f8SASoqKioqKioqKioqKioDEALK2ALK2F6c5gBenjd/EgEqKioqKioqKioqKioqAxECytgCythenjeAXp+I/xIBKioqKioqKioqKioqKgMSAsrYAs7AXp+JAF6g2n8SASoqKioqKioqKioqKioDEwLOwALOwF6g2oBeoiv/EgEqKioqKioqKioqKioqAxQCzsACzsBeoiwAXqN9fxIBKioqKioqKioqKioqKgMVAs7AAs7AXqN9gF6kzv8SASoqKioqKioqKioqKioDFgLOwALOwF6kzwBepiB/EgEqKioqKioqKioqKioqAxcC0qgC0qhepiCAXqdx/xIBKioqKioqKioqKioqKgMYAtKoAtKoXqdyAF6ow38SASoqKioqKioqKioqKioDGQLSqALSqF6ow4BeqhT/EgEqKioqKioqKioqKioqAyAC0qgC0qheqhUAXqtmfxIBKioqKioqKioqKioqKgMhAtKoAtKoXqtmgF6st/8SASoqKioqKioqKioqKioDIgLSqALWkF6suABergl/EgEqKioqKioqKioqKioqAyMC1pAC1pBergmAXq9a/xIBKioqKioqKioqKioqKgMkAtaQAtaQXq9bAF6wrH8SASoqKioqKioqKioqKioDJQLWkALWkF6wrIBesf3/EgEqKioqKioqKioqKioqAyYC1pAC1pBesf4AXrNPfxIBKioqKioqKioqKioqKgMnAtaQAtaQXrNPgF60oP8SASoqKioqKioqKioqKioDKALWkALWkF60oQBetfJ/EgEqKioqKioqKioqKioqAykC1pAC1pBetfKAXrdD/xIBKioqKioqKioqKioqKgMwAtaQAtaQXrdEAF64lX8SASoqKioqKioqKioqKioDMQLWkALWkF64lYBeueb/EgEqKioqKioqKioqKioqAzIC1pAC2nheuecAXrs4fxIBKioqKioqKioqKioqKgMzAtp4Atp4Xrs4gF68if8SASoqKioqKioqKioqKioDNALaeALaeF68igBevdt/EgEqKioqKioqKioqKioqAzUC2ngC2nhevduAXr8s/xIBKioqKioqKioqKioqKgM2Atp4Atp4Xr8tAF7Afn8SASoqKioqKioqKioqKioDNwLaeALaeF7AfoBewc//EgEqKioqKioqKioqKioqAzgC2ngC2nhewdAAXsMhfxIBKioqKioqKioqKioqKgM5Atp4Atp4XsMhgF7Ecv8SASoqKioqKioqKioqKioDQALaeALaeF7EcwBexcR/EgEqKioqKioqKioqKioqA0EC2ngC3mBexcSAXscV/xIBKioqKioqKioqKioqKgNCAt5gAt5gXscWAF7IZ38SASoqKioqKioqKioqKioDQwLeYALeYF7IZ4Beybj/EgEqKioqKioqKioqKioqA0QC3mAC3mBeybkAXssKfxIBKioqKioqKioqKioqKgNFAt5gAt5gXssKgF7MW/8SASoqKioqKioqKioqKioDRgLeYALeYF7MXABeza1/EgEqKioqKioqKioqKioqA0cC3mAC3mBeza2AXs7+/xIBKioqKioqKioqKioqKgNIAt5gAt5gXs7/AF7QUH8SASoqKioqKioqKioqKioDSQLeYALeYF7QUIBe0aH/EgEqKioqKioqKioqKioqA1AC3mAC3mBe0aIAXtLzfxIBKioqKioqKioqKioqKgNRAt5gAuJIXtLzgF7URP8SASoqKioqKioqKioqKioDUgLiSALiSF7URQBe1ZZ/EgEqKioqKioqKioqKioqA1MC4kgC4khe1ZaAXtbn/xIBKioqKioqKioqKioqKgNUAuJIAuJIXtboAF7YOX8SASoqKioqKioqKioqKioDVQLiSALiSF7YOYBe2Yr/EgEqKioqKioqKioqKioqA1YC4kgC4khe2YsAXtrcfxIBKioqKioqKioqKioqKgNXAuJIAuJIXtrcgF7cLf8SASoqKioqKioqKioqKioDWALiSALiSF7cLgBe3X9/EgEqKioqKioqKioqKioqA1kC4kgC4khe3X+AXt7Q/xIBKioqKioqKioqKioqKgNgAuJIAuYwXt7RAF7gIn8SASoqKioqKioqKioqKioDYQLmMALmMF7gIoBe4XP/EgEqKioqKioqKioqKioqA2IC5jAC5jBe4XQAXuLFfxIBKioqKioqKioqKioqKgNjAuYwAuYwXuLFgF7kFv8SASoqKioqKioqKioqKioDZALmMALmMF7kFwBe5Wh/EgEqKioqKioqKioqKioqA2UC5jAC5jBe5WiAXua5/xIBKioqKioqKioqKioqKgNmAbWAAbWAXua6AF7oC38SASoqKioqKioqKioqKioDZwG1gAG1gF7oC4Be6Vz/EgEqKioqKioqKioqKioqA2gC5jAC5jBe6V0AXuqufxIBKioqKioqKioqKioqKgNpAu4AAu4AXuqugF7r//8SASoqKioqKioqKioqKioDcALuAALuAF7sAABe7VF/EgEqKioqKioqKioqKioqA3EC7gAC7gBe7VGAXu6i/xIBKioqKioqKioqKioqKgNyAu4AAu4AXu6jAF7v9H8SASoqKioqKioqKioqKioDcwLuAALuAF7v9IBe8UX/EgEqKioqKioqKioqKioqA3QC7gAC7gBe8UYAXvKXfxIBKioqKioqKioqKioqKgN1Au4AAu4AXvKXgF7z6P8SASoqKioqKioqKioqKioDdgLuAALuAF7z6QBe9Tp/EgEqKioqKioqKioqKioqA3cC7gAC7gBe9TqAXvaL/xIBKioqKioqKioqKioqKgN4Au4AAvHoXvaMAF733X8SASoqKioqKioqKioqKioDeQLx6ALx6F733YBe+S7/EgEqKioqKioqKioqKioqA4AC8egC8ehe+S8AXvqAfxIBKioqKioqKioqKioqKgOBAvHoAvHoXvqAgF770f8SASoqKioqKioqKioqKioDggLx6ALx6F770gBe/SN/EgEqKioqKioqKioqKioqA4MC8egC8ehe/SOAXv50/xIBKioqKioqKioqKioqKgOEAvHoAvHoXv51AF7/xn8SASoqKioqKioqKioqKioDhQLx6ALx6F7/xoBfARf/EgEqKioqKioqKioqKioqA4YC8egC8ehfARgAXwJpfxIBKioqKioqKioqKioqKgOHAvHoAvHoXwJpgF8Duv8SASoqKioqKioqKioqKioDiALx6AL10F8DuwBfBQx/EgEqKioqKioqKioqKioqA4kBuWgBuWhfBQyAXwZd/xIBKioqKioqKioqKioqKgOQAbloAbloXwZeAF8Hr38SASoqKioqKioqKioqKioDkQL10AL10F8Hr4BfCQD/EgEqKioqKioqKioqKioqA5IC9dAC9dBfCQEAXwpSfxIBKioqKioqKioqKioqKgOTAvXQAvXQXwpSgF8Lo/8SASoqKioqKioqKioqKioDlAL10AL10F8LpABfDPV/EgEqKioqKioqKioqKioqA5UC9dAC9dBfDPWAXw5G/xIBKioqKioqKioqKioqKgOWAvXQAvXQXw5HAF8PmH8SASoqKioqKioqKioqKioDlwL10AL10F8PmIBfEOn/EgEqKioqKioqKioqKioqA5gC9dAC9dBfEOoAXxI7fxIBKioqKioqKioqKioqKgOZAvXQAvm4XxI7gF8TjP8SASoqKioqKioqKioqKioEAA=="
+}

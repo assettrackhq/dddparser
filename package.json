@@ -1,0 +1,49 @@
+{
+  "name": "dddparser",
+  "version": "0.1.0",
+  "description": "Parse EU tachograph driver card .ddd files (Gen1, Gen2) into JSON. Zero dependencies, works in Node.js and the browser.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "dddparser": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "keywords": [
+    "tachograph",
+    "ddd",
+    "driver card",
+    "tacho",
+    "smart tachograph",
+    "eu 561/2006",
+    "fleet",
+    "telematics",
+    "parser"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/theassettrack/dddparser.git"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
