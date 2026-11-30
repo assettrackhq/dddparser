@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1040" viewBox="0 0 960 1040" role="img" aria-labelledby="title description">
+  <title id="title">Inside a driver card .ddd file</title>
+  <desc id="description">Each elementary file has a five-byte header: FID, type and length. The example sequence contains Gen1 records and signatures, followed by the same elementary files for Gen2 and additional Gen2 and Gen2 v2 files. dddparser returns driver card data grouped by generation.</desc>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2328; font-size: 13px; }
+    .secondary { fill: #656d76; }
+    .heading { font-size: 16px; font-weight: 650; }
+    .code { font-weight: 650; }
+    .blue { fill: #0969da; }
+    .purple { fill: #8250df; }
+    .green { fill: #1a7f37; }
+    .gen1 { fill: #f0f6ff; stroke: #0969da; }
+    .gen2 { fill: #f7f2ff; stroke: #8250df; }
+    .signature { fill: #eef8f0; stroke: #1a7f37; }
+    .record { stroke-width: 1.2; }
+  </style>
+  <rect x="1" y="1" width="958" height="1038" rx="20" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="58" font-size="28" style="font-size:28px;font-weight:700">Inside a driver card .ddd file</text>
+  <text x="40" y="87" class="secondary">A sequence of elementary files (EFs), each with a 5-byte header</text>
+
+  <text x="40" y="134" class="heading">1 · One record</text>
+  <path d="M54 155 V149 H554 V155" fill="none" stroke="#656d76"/>
+  <text x="304" y="143" text-anchor="middle" class="secondary">5-byte header</text>
+  <g stroke="#d0d7de" fill="#f6f8fa">
+    <rect x="54" y="164" width="170" height="54"/>
+    <rect x="224" y="164" width="160" height="54"/>
+    <rect x="384" y="164" width="170" height="54"/>
+    <rect x="554" y="164" width="352" height="54" fill="#ffffff"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="139" y="196">FID · 2 bytes</text>
+    <text x="304" y="196">type · 1 byte</text>
+    <text x="469" y="196">length · 2 bytes</text>
+    <text x="730" y="196">data · length bytes</text>
+  </g>
+  <path d="M304 218 V238" stroke="#656d76" fill="none"/>
+  <text x="224" y="260" class="blue">0 = Gen1 data</text>
+  <text x="454" y="260" class="green">1 = Gen1 signature</text>
+  <text x="224" y="284" class="purple">2 = Gen2 data</text>
+  <text x="454" y="284" class="green">3 = Gen2 signature</text>
+
+  <path d="M40 310 H920" stroke="#d8dee4"/>
+  <text x="40" y="345" class="heading">2 · The file, record by record</text>
+  <g transform="translate(551 335)">
+    <rect width="12" height="12" rx="3" fill="#0969da"/>
+    <text x="20" y="11" class="secondary">Gen1</text>
+    <rect x="90" width="12" height="12" rx="3" fill="#8250df"/>
+    <text x="110" y="11" class="secondary">Gen2</text>
+    <rect x="180" width="12" height="12" rx="3" fill="#1a7f37"/>
+    <text x="200" y="11" class="secondary">Signature (sig.)</text>
+  </g>
+  <text x="54" y="377" class="secondary">Gen1 · read left to right, then continue on the next line</text>
+
+  <g class="record">
+    <rect x="54" y="391" width="110" height="88" rx="7" class="gen1"/>
+    <rect x="174" y="391" width="110" height="88" rx="7" class="gen1"/>
+    <rect x="294" y="391" width="206" height="88" rx="7" class="gen1"/>
+    <rect x="510" y="391" width="194" height="88" rx="7" class="gen1"/>
+    <rect x="704" y="391" width="46" height="88" rx="7" class="signature"/>
+    <rect x="760" y="391" width="146" height="88" rx="7" class="gen1"/>
+  </g>
+  <g>
+    <text x="68" y="416" class="code blue">0x0002</text><text x="68" y="443">ICC</text>
+    <text x="188" y="416" class="code blue">0x0005</text><text x="188" y="443">IC</text>
+    <text x="308" y="416" class="code blue">0x0501</text><text x="308" y="443">Application</text><text x="308" y="463">identification</text>
+    <text x="524" y="416" class="code blue">0x0520</text><text x="524" y="443">Identification</text>
+    <text x="727" y="443" text-anchor="middle" class="green">sig.</text>
+    <text x="774" y="416" class="code blue">0x0504</text><text x="774" y="443">Events</text>
+  </g>
+  <g class="record">
+    <rect x="54" y="497" width="146" height="88" rx="7" class="gen1"/>
+    <rect x="210" y="497" width="194" height="88" rx="7" class="gen1"/>
+    <rect x="404" y="497" width="46" height="88" rx="7" class="signature"/>
+    <rect x="460" y="497" width="180" height="88" rx="7" class="gen1"/>
+    <rect x="650" y="497" width="176" height="88" rx="7" class="gen1"/>
+    <rect x="836" y="497" width="70" height="88" rx="7" class="gen1"/>
+  </g>
+  <g>
+    <text x="68" y="522" class="code blue">0x0505</text><text x="68" y="549">Faults</text>
+    <text x="224" y="522" class="code blue">0x0506</text><text x="224" y="549">Driver activity</text>
+    <text x="427" y="549" text-anchor="middle" class="green">sig.</text>
+    <text x="474" y="522" class="code blue">0x0507</text><text x="474" y="549">Vehicles used</text>
+    <text x="664" y="522" class="code blue">0x0508</text><text x="664" y="549">Places</text>
+    <text x="871" y="549" text-anchor="middle" class="blue">…</text>
+  </g>
+
+  <text x="54" y="622" class="secondary">Then Gen2 · the same EFs again, plus the following additions</text>
+  <g class="record">
+    <rect x="54" y="637" width="204" height="110" rx="7" class="gen2"/>
+    <rect x="54" y="719" width="204" height="28" rx="7" class="signature"/>
+    <rect x="268" y="637" width="148" height="110" rx="7" class="gen2"/>
+    <rect x="426" y="637" width="148" height="110" rx="7" class="gen2"/>
+    <rect x="584" y="637" width="148" height="110" rx="7" class="gen2"/>
+    <rect x="742" y="637" width="164" height="110" rx="7" class="gen2"/>
+  </g>
+  <g>
+    <text x="68" y="663" class="code purple">Same EFs</text><text x="68" y="688">type 2 · Gen2 data</text>
+    <text x="68" y="738" class="green">type 3 · signature</text>
+    <text x="282" y="661" class="secondary">Gen2 only</text><text x="282" y="685" class="code purple">0x0523</text><text x="282" y="710">Vehicle units</text><text x="282" y="730">used</text>
+    <text x="440" y="661" class="secondary">Gen2 only</text><text x="440" y="685" class="code purple">0x0524</text><text x="440" y="710">GNSS places</text>
+    <text x="598" y="661" class="secondary">Gen2 v2 only</text><text x="598" y="685" class="code purple">0x0528</text><text x="598" y="710">Border</text><text x="598" y="730">crossings</text>
+    <text x="756" y="661" class="secondary">Gen2 v2 only</text><text x="756" y="685" class="code purple">0x0529</text><text x="756" y="710">Load/unload</text><text x="756" y="730">operations</text>
+  </g>
+
+  <path d="M40 777 H920" stroke="#d8dee4"/>
+  <text x="40" y="813" class="heading">3 · What dddparser returns</text>
+  <rect x="54" y="833" width="852" height="177" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="74" y="859">
+    <tspan x="74">{ cardType: 'driver', generation: 2,</tspan>
+    <tspan x="90" dy="22" class="blue">gen1: {…},</tspan>
+    <tspan x="90" dy="22" class="purple">gen2: { identification, activity, vehicles, places,</tspan>
+    <tspan x="140" dy="22" class="purple">gnssPlaces, borderCrossings, loadUnloadOperations },</tspan>
+    <tspan x="90" dy="22">warnings: []</tspan>
+    <tspan x="74" dy="22">}</tspan>
+  </text>
+</svg>

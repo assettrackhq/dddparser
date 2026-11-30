@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="766" viewBox="0 0 960 766" role="img" aria-labelledby="title description">
+  <title id="title">What dddparser does</title>
+  <desc id="description">Parse card or vehicle unit downloads into typed JSON, then optionally verify signatures, analyze driving times or anonymize the parsed data.</desc>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2328; font-size: 13px; }
+    .secondary { fill: #656d76; } .heading { font-size: 16px; font-weight: 650; }
+    .blue { fill: #0969da; } .purple { fill: #8250df; } .green { fill: #1a7f37; }
+    .gen1 { fill: #f0f6ff; stroke: #0969da; } .gen2 { fill: #f7f2ff; stroke: #8250df; }
+    .signature { fill: #eef8f0; stroke: #1a7f37; } .record { stroke-width: 1.2; }
+  </style>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#656d76"/></marker></defs>
+  <rect x="1" y="1" width="958" height="764" rx="20" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="58" style="font-size:28px;font-weight:700">What dddparser does</text>
+  <text x="40" y="87" class="secondary">Parse a download, then choose the optional steps you need</text>
+  <g class="record">
+    <rect x="40" y="243" width="140" height="80" rx="7" fill="#f6f8fa" stroke="#d0d7de"/>
+    <rect x="220" y="147" width="480" height="122" rx="7" class="gen1"/>
+    <rect x="220" y="309" width="480" height="122" rx="7" class="gen2"/>
+    <rect x="760" y="243" width="160" height="80" rx="7" fill="#f6f8fa" stroke="#d0d7de"/>
+  </g>
+  <g stroke="#656d76" fill="none">
+    <path d="M180 283 H200 V208 H214" marker-end="url(#arrow)"/>
+    <path d="M200 283 V370 H214" marker-end="url(#arrow)"/>
+    <path d="M700 208 H730 V283 H754" marker-end="url(#arrow)"/>
+    <path d="M700 370 H730 V283"/>
+  </g>
+  <text x="110" y="289" text-anchor="middle" class="heading">.ddd bytes</text>
+  <text x="240" y="178" class="heading blue">parseCard()</text>
+  <text x="240" y="207">driver / workshop / control / company card</text>
+  <text x="240" y="241" class="secondary">Gen1 · Gen2 · Gen2 v2</text>
+  <text x="240" y="300" class="secondary">or</text>
+  <text x="240" y="340" class="heading purple">parseVehicleUnit()</text>
+  <text x="240" y="369">VU download</text>
+  <text x="240" y="403" class="secondary">TREP 0x01–05 · 0x21–25 · 0x31–35</text>
+  <text x="840" y="289" text-anchor="middle" class="heading">typed JSON</text>
+  <text x="40" y="479" class="heading">Optional steps</text>
+  <g stroke="#656d76" fill="none">
+    <path d="M840 323 V499 H180 V524" marker-end="url(#arrow)"/>
+    <path d="M480 499 V524" marker-end="url(#arrow)"/>
+    <path d="M780 499 V524" marker-end="url(#arrow)"/>
+  </g>
+  <g class="record">
+    <rect x="40" y="530" width="280" height="128" rx="7" class="signature"/>
+    <rect x="340" y="530" width="280" height="128" rx="7" class="gen1"/>
+    <rect x="640" y="530" width="280" height="128" rx="7" class="gen2"/>
+  </g>
+  <text x="60" y="560" class="heading green">verifyCard() /</text>
+  <text x="60" y="585" class="heading green">verifyVehicleUnit()</text>
+  <text x="60" y="632">→ signature report</text>
+  <text x="360" y="560" class="heading blue">analyzeDrivingTimes()</text>
+  <text x="360" y="585" class="secondary">Card activity days</text>
+  <text x="360" y="632">→ 561/2006 infringements</text>
+  <text x="660" y="560" class="heading purple">anonymize()</text>
+  <text x="660" y="632">→ shareable JSON</text>
+  <path d="M40 692 H920" stroke="#d8dee4"/>
+  <text x="40" y="731" class="secondary">Zero dependencies · Node.js and browsers · CLI: npx dddparser file.ddd --verify --compliance</text>
+</svg>
