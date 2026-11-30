@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    name: Typecheck and test (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        # Tests run the TypeScript sources directly, which needs Node type stripping (22.18+).
+        node: [22, 24, 26]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+
+  package:
+    name: Built package on Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        # The lowest supported version from package.json "engines", and the current LTS.
+        node: [20, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Run the CLI from dist
+        run: |
+          node dist/cli.js test/fixtures/way-platform/005/card.ddd --compliance
+          node dist/cli.js test/fixtures/way-platform/vu-000/vu.ddd --json --anonymize > /dev/null
+          # The fixtures have zeroed certificates, so verification reports "not valid" (exit code 3).
+          node dist/cli.js test/fixtures/way-platform/005/card.ddd --verify || test $? -eq 3
+      - run: npm pack --dry-run

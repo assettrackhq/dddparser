@@ -239,7 +239,7 @@ npm run build       # emits dist/
 node docs/render.ts # redraws docs/activity-week.svg and docs/compliance.svg
 ```
 
-The source is plain TypeScript run directly by Node (type stripping), so tests need no build step.
+The source is plain TypeScript run directly by Node (type stripping, Node 22.18 or later), so tests need no build step. The published package needs Node 20 or later.
 
 ## Credits
 
