@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.1
 
 Fixes found by testing against Gen2 version 1 vehicle unit downloads from a Continental DTCO 4.0:
 

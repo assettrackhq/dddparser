@@ -1,6 +1,6 @@
 {
   "name": "dddparser",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Parse EU tachograph .ddd files (driver, workshop, control and company cards; vehicle unit downloads; Gen1, Gen2, Gen2 v2), verify their signatures and check 561/2006 driving times. Zero dependencies, works in Node.js and the browser.",
   "license": "MIT",
   "type": "module",

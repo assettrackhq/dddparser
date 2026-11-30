@@ -214,7 +214,7 @@ try {
 
 ## Limitations
 
-- Gen2 version 1 vehicle unit downloads are tested against Continental DTCO 4.0 downloads made with test certificates: every transfer signature verifies, the chain to the ERCA root cannot. Gen2 version 2 vehicle unit signatures are not yet tested against a real file.
+- Gen2 version 1 vehicle unit downloads are tested against Continental DTCO 4.0 downloads made with test certificates: every transfer signature verifies, the chain to the ERCA root cannot.
 - Manufacturer-specific transfers (for example TREP `0x11` in Continental 4 Hz speed downloads) are not decoded: parsing stops there with a warning.
 - A vehicle unit download that mixes generations is verified only for the generation of its certificates.
 - Compliance analysis is indicative (see above); severity is simplified.
