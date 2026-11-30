@@ -169,7 +169,8 @@ export function parseVehicleUnit(input: Uint8Array | ArrayBuffer): VehicleUnitDo
         decode = apply;
       } else {
         const v2 = generation === 'gen2v2';
-        const frame = readGen2Frame(r, gen2ArrayCount(kind, v2));
+        // The overview signature does not cover its MSCA and VU certificate arrays (verified on DTCO 4.0 downloads).
+        const frame = readGen2Frame(r, gen2ArrayCount(kind, v2), kind === 1 ? 2 : 0);
         signedData = frame.signedData;
         signature = frame.signature ?? new Uint8Array(0);
         decode = () => {
@@ -195,7 +196,7 @@ export function parseVehicleUnit(input: Uint8Array | ArrayBuffer): VehicleUnitDo
               break;
             }
             default: {
-              const v = parseGen2Technical(frame.arrays, v2);
+              const v = parseGen2Technical(frame.arrays);
               technicalData = keepFirst(technicalData, v, name);
             }
           }

@@ -385,6 +385,59 @@ describe('vehicle unit download, gen2 v2 with 96 days', () => {
   });
 });
 
+describe('vehicle unit download, gen2 version 1 layout', () => {
+  // Record array: recordType, recordSize (u16), noOfRecords (u16), records.
+  const array = (type: number, size: number, ...records: number[][]): number[] => [
+    type, size >> 8, size & 0xff, records.length >> 8, records.length & 0xff, ...records.flat(),
+  ];
+  const text = (s: string, n: number): number[] => [...Buffer.from(s.padEnd(n), 'latin1')];
+  const cert = (n: number): number[] => Array.from({ length: 205 }, () => n);
+  const overview = [
+    0x76, 0x21,
+    ...array(0x04, 205, cert(1)),
+    ...array(0x0f, 205, cert(2)),
+    ...array(0x0a, 17, text('WDBN16ZZ2BY261236', 17)),
+    ...array(0x0b, 14, [0x01, ...text('VS TCO 40', 13)]), // VehicleRegistrationNumber: no nation in v1
+    ...array(0x03, 4, [0x5d, 0x19, 0xe4, 0x4a]),
+    ...array(0x13, 8, [0x5c, 0x85, 0xa5, 0x00, 0x5d, 0x19, 0xda, 0xcc]),
+    ...array(0x02, 1, [0x00]),
+    ...array(0x14, 59),
+    ...array(0x10, 99),
+    ...array(0x11, 32),
+    ...array(0x08, 2, [0xaa, 0xbb]),
+  ];
+  // Technical data of version 1 has seven arrays: identification, paired sensors, external GNSS,
+  // calibrations, cards, ITS consents, power supply interruptions.
+  const technical = [
+    0x76, 0x25,
+    ...array(0x19, 126),
+    ...array(0x20, 28),
+    ...array(0x21, 28),
+    ...array(0x0c, 222),
+    ...array(0x0e, 45),
+    ...array(0x17, 20, Array(20).fill(0)),
+    ...array(0x1f, 87),
+    ...array(0x08, 2, [0xcc, 0xdd]),
+  ];
+  const file = Uint8Array.from([...overview, ...technical]);
+  const vu = parseVehicleUnit(file);
+
+  it('reads the registration without a nation and the seven technical data arrays', () => {
+    assert.deepEqual(vu.warnings, []);
+    assert.equal(vu.generation, 'gen2');
+    assert.deepEqual(vu.overview?.registration, { nation: null, number: 'VS TCO 40' });
+    assert.equal(vu.overview?.vin, 'WDBN16ZZ2BY261236');
+    assert.deepEqual(vu.transfers.map((t) => t.name), ['overview', 'technical_data']);
+    assert.deepEqual(vu.technicalData?.calibrations, []);
+  });
+
+  it('leaves the certificate arrays out of the signed overview data', () => {
+    checkFraming(file, vu.transfers, 'gen2');
+    assert.equal(vu.transfers[0]!.signedData[0], 0x0a);
+    assert.equal(vu.overview?.mscaCertificate?.[0], 1);
+  });
+});
+
 describe('vehicle unit download, damaged input', () => {
   const full = load('vu-000');
   const parsed = parseVehicleUnit(full);
@@ -459,14 +512,21 @@ describe('vehicle unit download, damaged input', () => {
 
 /**
  * The transfers must account for every byte of the file: `0x76 <TREP>`, the signed data and the signature
- * (gen2: plus the 5-byte header of the signature array) follow each other without gaps.
+ * (gen2: plus the 5-byte header of the signature array, and the overview's certificate arrays) follow each
+ * other without gaps.
  */
+const readUInt16 = (b: Uint8Array, o: number): number => (b[o]! << 8) | b[o + 1]!;
+
 function checkFraming(file: Uint8Array, transfers: VuTransfer[], kind: 'gen1' | 'gen2'): void {
   let off = 0;
   for (const t of transfers) {
     assert.equal(file[off], 0x76);
     assert.equal(file[off + 1], t.trep);
     off += 2;
+    // The gen2 overview signature does not cover its two certificate arrays.
+    if (kind === 'gen2' && (t.trep & 0x0f) === 1) {
+      for (let i = 0; i < 2; i++) off += 5 + readUInt16(file, off + 1) * readUInt16(file, off + 3);
+    }
     assert.equal(Buffer.compare(file.subarray(off, off + t.signedData.length), t.signedData), 0);
     off += t.signedData.length;
     if (kind === 'gen2') off += 5;

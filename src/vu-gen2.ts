@@ -44,7 +44,7 @@ export interface RecordArray {
 
 export interface Gen2Frame {
   arrays: RecordArray[];
-  /** All arrays before the signature array. */
+  /** The arrays before the signature array that the signature covers. */
   signedData: Uint8Array;
   /** Data of the signature array, null when empty. */
   signature: Uint8Array | null;
@@ -62,7 +62,8 @@ export function gen2ArrayCount(kind: number, v2: boolean): number {
     case 4:
       return 1;
     default:
-      return v2 ? 6 : 3;
+      // v1: identification, paired sensors, external GNSS, calibrations, cards, ITS consents, power interruptions.
+      return v2 ? 6 : 7;
   }
 }
 
@@ -73,11 +74,17 @@ function readRecordArray(r: ByteReader): RecordArray {
   return { recordType, recordSize, noOfRecords, data: r.raw(recordSize * noOfRecords) };
 }
 
-/** Reads `count` record arrays followed by the signature array. Throws ParseError when the data is truncated. */
-export function readGen2Frame(r: ByteReader, count: number): Gen2Frame {
-  const start = r.offset;
+/**
+ * Reads `count` record arrays followed by the signature array. The first `unsigned` arrays are left out
+ * of the signed data (the certificate arrays of the overview). Throws ParseError when the data is truncated.
+ */
+export function readGen2Frame(r: ByteReader, count: number, unsigned = 0): Gen2Frame {
+  let start = r.offset;
   const arrays: RecordArray[] = [];
-  for (let i = 0; i < count; i++) arrays.push(readRecordArray(r));
+  for (let i = 0; i < count; i++) {
+    arrays.push(readRecordArray(r));
+    if (i < unsigned) start = r.offset;
+  }
   const signedEnd = r.offset;
   const sig = readRecordArray(r);
   return {
@@ -115,7 +122,12 @@ export function parseGen2Overview(arrays: RecordArray[]): VuOverview {
   const downloads = records(download, (r) => readDownload(r, true));
   return {
     vin: first(vin, (r) => r.ia5(17)) ?? '',
-    registration: first(vrn, (r) => r.vehicleRegistration()),
+    // Gen2 v1 stores VehicleRegistrationNumber (14 bytes, no nation); v2 VehicleRegistrationIdentification (15).
+    registration: first(vrn, (r, size) => {
+      if (size !== 14) return r.vehicleRegistration();
+      const number = r.text(13);
+      return number ? { nation: null, number } : null;
+    }),
     currentDateTime: first(now, (r) => r.time()),
     downloadablePeriod: p ?? { begin: null, end: null },
     cardSlotsStatus: { driver: slotStatus(status & 0x0f), codriver: slotStatus(status >> 4) },
@@ -168,10 +180,9 @@ export function parseGen2DetailedSpeed(arrays: RecordArray[]): VuDetailedSpeedBl
 }
 
 /** TREP 0x25 / 0x35. */
-export function parseGen2Technical(arrays: RecordArray[], v2: boolean): VuTechnicalData {
+export function parseGen2Technical(arrays: RecordArray[]): VuTechnicalData {
   const [identification, sensors] = arrays;
-  const gnss = v2 ? arrays[2] : undefined;
-  const calibration = v2 ? arrays[3] : arrays[2];
+  const [, , gnss, calibration] = arrays;
   const calibrations: VuCalibration[] = records(calibration, (r, size) => readCalibration(r, size));
   return {
     identification: first(identification, (r) => readIdentification(r, true)),

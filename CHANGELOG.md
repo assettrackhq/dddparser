@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+Fixes found by testing against Gen2 version 1 vehicle unit downloads from a Continental DTCO 4.0:
+
+- Overview: the vehicle registration is a 14-byte VehicleRegistrationNumber without a nation in version 1 (`nation: null`).
+- Technical data: version 1 has seven record arrays (paired sensors, external GNSS, calibrations, cards, ITS consents, power supply interruptions); the last four were read as the signature, so the rest of the file was dropped.
+- Signature verification: the overview signature does not cover its MSCA and VU certificate arrays.
+
 ## 0.2.0
 
 - Workshop, control and company cards (`parseCard`, `cardType`); `parseDriverCard` stays as an alias.
