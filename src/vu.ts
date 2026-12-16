@@ -7,6 +7,7 @@
 import type { ActivityDay } from './activity.ts';
 import { ByteReader, ParseError } from './reader.ts';
 import {
+  GEN1_CERTIFICATE_SIZE,
   GEN1_SIGNATURE_SIZE,
   parseGen1Activities,
   parseGen1DetailedSpeed,
@@ -83,6 +84,11 @@ export function parseVehicleUnit(input: Uint8Array | ArrayBuffer): VehicleUnitDo
   let technicalData: VuTechnicalData | null = null;
   let interfaceGeneration: VuGeneration | null = null;
   let seenSpeed = false;
+  let incomplete: string | null = null;
+  const stop = (why: string): void => {
+    warnings.push(why);
+    incomplete = why;
+  };
 
   const keepFirst = <T>(current: T | null, value: T, name: string): T => {
     if (current !== null) warnings.push(`Duplicate ${name} transfer ignored`);
@@ -92,11 +98,11 @@ export function parseVehicleUnit(input: Uint8Array | ArrayBuffer): VehicleUnitDo
   while (r.remaining > 0) {
     const start = r.offset;
     if (bytes[start] !== 0x76) {
-      warnings.push(`Unexpected data at offset ${start} (not a transfer): ${r.remaining} bytes ignored`);
+      stop(`Unexpected data at offset ${start} (not a transfer): ${r.remaining} bytes ignored`);
       break;
     }
     if (r.remaining < 2) {
-      warnings.push(`Truncated transfer header at offset ${start}`);
+      stop(`Truncated transfer header at offset ${start}`);
       break;
     }
     r.skip(1);
@@ -109,7 +115,7 @@ export function parseVehicleUnit(input: Uint8Array | ArrayBuffer): VehicleUnitDo
         interfaceGeneration = generation;
         transfers.push({ trep, generation, name: 'interface_version', signedData: data, signature: null });
       } catch {
-        warnings.push(`Truncated interface version transfer at offset ${start}`);
+        stop(`Truncated interface version transfer at offset ${start}`);
         break;
       }
       continue;
@@ -117,7 +123,7 @@ export function parseVehicleUnit(input: Uint8Array | ArrayBuffer): VehicleUnitDo
 
     const info = classify(trep);
     if (!info) {
-      warnings.push(`Unknown transfer type ${hex(trep)} at offset ${start}: the rest of the file was ignored`);
+      stop(`Unknown transfer type ${hex(trep)} at offset ${start}: the rest of the file was ignored`);
       break;
     }
     const { generation, kind } = info;
@@ -164,7 +170,8 @@ export function parseVehicleUnit(input: Uint8Array | ArrayBuffer): VehicleUnitDo
             apply = () => (technicalData = keepFirst(technicalData, v, name));
           }
         }
-        signedData = bytes.slice(dataStart, r.offset);
+        // The overview signature starts at the VIN, after the MSCA and VU certificates (Annex IB, Appendix 7, DDP_029).
+        signedData = bytes.slice(dataStart + (kind === 1 ? 2 * GEN1_CERTIFICATE_SIZE : 0), r.offset);
         signature = r.raw(GEN1_SIGNATURE_SIZE).slice();
         decode = apply;
       } else {
@@ -203,7 +210,7 @@ export function parseVehicleUnit(input: Uint8Array | ArrayBuffer): VehicleUnitDo
         };
       }
     } catch (e) {
-      warnings.push(`${where}: ${e instanceof Error ? e.message : String(e)}. The rest of the file was ignored`);
+      stop(`${where}: ${e instanceof Error ? e.message : String(e)}. The rest of the file was ignored`);
       break;
     }
 
@@ -233,7 +240,7 @@ export function parseVehicleUnit(input: Uint8Array | ArrayBuffer): VehicleUnitDo
     dataTransfers[0]?.generation ?? interfaceGeneration ?? 'gen1',
   );
 
-  return { generation, overview, activities: days, eventsAndFaults, detailedSpeed, technicalData, transfers, warnings };
+  return { generation, overview, activities: days, eventsAndFaults, detailedSpeed, technicalData, transfers, incomplete, warnings };
 }
 
 /**
@@ -255,7 +262,7 @@ function fillDistances(days: VuActivityDay[]): void {
       for (const g of day.gnssAccumulatedDriving ?? []) seen.push(g.odometerKm);
       // A vehicle cannot cover more than ~3000 km in a day; readings outside that window are noise.
       const plausible = seen.filter((km): km is number => km !== null && km <= end && end - km <= 3000);
-      start = plausible.length > 0 ? Math.min(...plausible) : end;
+      start = plausible.reduce((a, b) => Math.min(a, b), end);
     }
     day.distanceKm = Math.max(0, end - start);
   }

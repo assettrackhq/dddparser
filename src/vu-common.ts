@@ -1,9 +1,8 @@
 // Primitive decoders shared by the vehicle unit parsers.
 // Ported in part from way-platform/tachograph-go (MIT, Copyright (c) 2025 Way Data Technologies Oy).
 
-import type { ActivityChange } from './activity.ts';
+import { decodeChange, type ActivityChange } from './activity.ts';
 import type { CardType, ControlActivity, FullCardNumber, GnssPoint } from './card.ts';
-import { ACTIVITIES } from './codes.ts';
 import type { ByteReader } from './reader.ts';
 import type { VuSlotStatus } from './vu-types.ts';
 
@@ -68,19 +67,9 @@ export function controlType(t: number): ControlActivity['type'] {
   };
 }
 
-/** ActivityChangeInfo (2 bytes): s (slot), c (crew), p (card not inserted), aa (activity), 11 bit minute. */
-export function decodeChange(v: number): ActivityChange {
-  const minute = v & 0x07ff;
-  const hh = String(Math.floor(minute / 60)).padStart(2, '0');
-  const mm = String(minute % 60).padStart(2, '0');
-  return {
-    minute,
-    time: `${hh}:${mm}`,
-    activity: ACTIVITIES[(v >> 11) & 3]!,
-    slot: v & 0x8000 ? 'co-driver' : 'driver',
-    crew: (v & 0x4000) !== 0,
-    cardInserted: (v & 0x2000) === 0,
-  };
+/** The activity changes of a record array; a change past the end of the day is dropped. */
+export function changeList(values: number[]): ActivityChange[] {
+  return values.map((v) => decodeChange(v, 'vu')).filter((c): c is ActivityChange => c !== null);
 }
 
 /**

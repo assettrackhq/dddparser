@@ -445,7 +445,7 @@ describe('vehicle unit download, damaged input', () => {
   /** Offset of the n-th transfer (0-based) in the file. */
   function offsetOf(n: number): number {
     let off = 0;
-    for (const t of parsed.transfers.slice(0, n)) off += 2 + t.signedData.length + 128;
+    for (const t of parsed.transfers.slice(0, n)) off += 2 + (t.trep === 1 ? 2 * 194 : 0) + t.signedData.length + 128;
     return off;
   }
 
@@ -456,6 +456,7 @@ describe('vehicle unit download, damaged input', () => {
     assert.equal(vu.activities.length, 2);
     assert.equal(vu.warnings.length, 1);
     assert.match(vu.warnings[0]!, /activities transfer \(TREP 0x02\)/);
+    assert.equal(vu.incomplete, vu.warnings[0]);
   });
 
   it('keeps earlier transfers when the signature is cut off', () => {
@@ -523,7 +524,8 @@ function checkFraming(file: Uint8Array, transfers: VuTransfer[], kind: 'gen1' | 
     assert.equal(file[off], 0x76);
     assert.equal(file[off + 1], t.trep);
     off += 2;
-    // The gen2 overview signature does not cover its two certificate arrays.
+    // The overview signature does not cover its two certificates (gen1) or certificate arrays (gen2).
+    if (kind === 'gen1' && t.trep === 1) off += 2 * 194;
     if (kind === 'gen2' && (t.trep & 0x0f) === 1) {
       for (let i = 0; i < 2; i++) off += 5 + readUInt16(file, off + 1) * readUInt16(file, off + 3);
     }

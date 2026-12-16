@@ -76,7 +76,10 @@ export class ByteReader {
   date(): string | null {
     const b = this.raw(4);
     const s = Array.from(b, (x) => bcdByte(x)).join('');
-    if (!/^\d{8}$/.test(s) || s === '00000000') return null;
+    if (!/^\d{8}$/.test(s)) return null;
+    const [y, m, d] = [Number(s.slice(0, 4)), Number(s.slice(4, 6)), Number(s.slice(6, 8))];
+    const t = new Date(Date.UTC(y, m - 1, d));
+    if (m < 1 || d < 1 || t.getUTCMonth() !== m - 1 || t.getUTCDate() !== d) return null;
     return `${s.slice(0, 4)}-${s.slice(4, 6)}-${s.slice(6, 8)}`;
   }
 

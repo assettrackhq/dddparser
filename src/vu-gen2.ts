@@ -5,7 +5,7 @@
 
 import type { SpecificCondition } from './card.ts';
 import { ByteReader } from './reader.ts';
-import { datePart, decodeChange, km, slotStatus } from './vu-common.ts';
+import { changeList, datePart, km, slotStatus } from './vu-common.ts';
 import {
   readBorderCrossing,
   readCalibration,
@@ -149,7 +149,7 @@ export function parseGen2Activities(arrays: RecordArray[], v2: boolean): VuActiv
     presenceCounter: null,
     distanceKm: 0,
     odometerMidnightKm: first(odometer, (r) => km(r)),
-    changes: records(changes, (r) => decodeChange(r.u16())),
+    changes: changeList(records(changes, (r) => r.u16())),
     sessions: records(sessions, (r) => readSession(r, true)),
     places: records(places, (r) => readPlace(r, gen)),
     specificConditions,

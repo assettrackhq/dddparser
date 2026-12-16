@@ -80,8 +80,9 @@ report.remainingThisWeek;
 | `daily_rest` | 8(2) | 11h (or 3h + 9h, or reduced 9h) within 24h; 9h within 30h with two drivers |
 | `daily_rest_reduced_limit` | 8(4) | at most three reduced daily rests between weekly rests |
 | `weekly_rest` | 8(6) | 45h (or reduced 24h) within six 24h periods |
+| `weekly_rest_reduced_consecutive` | 8(6) | no two reduced weekly rests in a row |
 
-Severity (`minor`, `serious`, `very_serious`) is a simplified reading of Annex I of Regulation (EU) 2016/403. **The result is indicative, not certified analysis software.** Not handled: ferry/train interruptions (Art. 9), exemptions and derogations (Art. 3, 12, 13), compensation of reduced weekly rests, the 12-day coach exception.
+Severity (`minor`, `serious`, `very_serious`) is a simplified reading of Annex I of Regulation (EU) 2016/403. **The result is indicative, not certified analysis software.** Not handled: ferry/train interruptions (Art. 9), exemptions and derogations (Art. 3, 12, 13), compensation of reduced weekly rests, the two consecutive reduced weekly rests allowed in international goods transport, the 12-day coach exception.
 
 ## Signature verification
 
