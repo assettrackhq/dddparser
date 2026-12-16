@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.0
 
 Fixes from an audit of the parser, the signature checks and the driving time rules:
 
