@@ -4,7 +4,7 @@
 
 import type { SpecificCondition } from './card.ts';
 import type { ByteReader } from './reader.ts';
-import { datePart, decodeChange, km, slotStatus } from './vu-common.ts';
+import { changeList, datePart, km, slotStatus } from './vu-common.ts';
 import {
   readCalibration,
   readCompanyLock,
@@ -34,6 +34,7 @@ import type {
 } from './vu-types.ts';
 
 export const GEN1_SIGNATURE_SIZE = 128;
+export const GEN1_CERTIFICATE_SIZE = 194;
 
 function repeat<T>(count: number, fn: () => T | null): T[] {
   const out: T[] = [];
@@ -46,8 +47,8 @@ function repeat<T>(count: number, fn: () => T | null): T[] {
 
 /** TREP 0x01. */
 export function parseGen1Overview(r: ByteReader): VuOverview {
-  const mscaCertificate = r.raw(194).slice();
-  const vuCertificate = r.raw(194).slice();
+  const mscaCertificate = r.raw(GEN1_CERTIFICATE_SIZE).slice();
+  const vuCertificate = r.raw(GEN1_CERTIFICATE_SIZE).slice();
   const vin = r.ia5(17);
   const registration = r.vehicleRegistration();
   const currentDateTime = r.time();
@@ -76,7 +77,7 @@ export function parseGen1Activities(r: ByteReader): VuActivityDay {
   const time = r.time();
   const odometerMidnightKm = km(r);
   const sessions = repeat(r.u16(), () => readSession(r, false));
-  const changes = repeat(r.u16(), () => decodeChange(r.u16()));
+  const changes = changeList(repeat(r.u16(), () => r.u16()));
   const places = repeat(r.u8(), () => readPlace(r, 'gen1'));
   const specificConditions: SpecificCondition[] = repeat(r.u16(), () => readSpecificCondition(r));
   return {

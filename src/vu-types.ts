@@ -273,6 +273,8 @@ export interface VehicleUnitDownload {
   detailedSpeed: VuDetailedSpeedBlock[];
   technicalData: VuTechnicalData | null;
   transfers: VuTransfer[];
+  /** Why parsing stopped before the end of the data, null when every byte was read. Verification fails while it is set. */
+  incomplete: string | null;
   /** Problems met while parsing; everything that could be parsed is still returned. */
   warnings: string[];
 }

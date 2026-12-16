@@ -417,6 +417,21 @@ describe('verifyCard, synthetic Gen1 card', () => {
     assert.match(r2.generations[0]!.chain.find((s) => s.role === 'equipment')!.error!, /Unexpected equipment type 6/);
   });
 
+  it('refuses an `at` that is not a valid date', async () => {
+    const pki = await gen1Pki();
+    await assert.rejects(verifyCard(encodeDdd(gen1Card(pki)), { ...gen1Options(pki), at: new Date('not a date') }), /Invalid options.at/);
+  });
+
+  it('fails a download that repeats a signed file', async () => {
+    const pki = await gen1Pki();
+    const other = randomBytes(90, 99);
+    const files = [...gen1Card(pki), file(FID.DRIVER_ACTIVITY_DATA, 1, other), file(FID.DRIVER_ACTIVITY_DATA, 1, rsaSign(pki.card, other), true)];
+    const r = await verifyCard(encodeDdd(files), gen1Options(pki));
+    assert.equal(r.valid, false);
+    const items = r.generations[0]!.items.filter((i) => i.name === 'driver_activity_data');
+    assert.ok(items.length > 0 && items.every((i) => !i.ok && i.error === 'File appears more than once in the download'));
+  });
+
   it('enforces End Of Validity when `at` is given', async () => {
     const pki = await gen1Pki({ eov: timeReal('2030-01-01T00:00:00Z') });
     const ok = await verifyCard(gen1Card(pki), { ...gen1Options(pki), at: new Date('2029-12-31T00:00:00Z') });
@@ -667,6 +682,12 @@ describe('verifyVehicleUnit', () => {
     const options = gen1Options(pki);
     const ok = await verifyVehicleUnit(download, options);
     assert.equal(ok.valid, true);
+    // The unsigned interface version transfer that opens a 2nd version download is not a failure.
+    const versioned = { ...download, transfers: [{ trep: 0x00, generation: 'gen1' as const, name: 'interface_version', signedData: Uint8Array.of(1, 1), signature: null }, ...download.transfers] };
+    assert.equal((await verifyVehicleUnit(versioned, options)).valid, true);
+    const cut = await verifyVehicleUnit({ ...download, incomplete: 'activities transfer: truncated' }, options);
+    assert.equal(cut.valid, false);
+    assert.match(cut.error!, /Download incomplete/);
     assert.deepEqual(ok.generations[0]!.chain.map((s) => [s.role, s.ok]), [['root', true], ['ca', true], ['equipment', true]]);
     assert.equal(ok.generations[0]!.chain[2]!.certificate!.equipmentType, 6);
 

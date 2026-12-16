@@ -5,7 +5,9 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, it } from 'node:test';
-import { dayIntervals, daySummary, parseCard, parseDriverCard, ParseError, readFiles, type CardApplicationData } from '../src/index.ts';
+import { decodeChange } from '../src/activity.ts';
+import { ByteReader } from '../src/reader.ts';
+import { dayIntervals, daySummary, parseCard, parseDriverActivity, parseDriverCard, ParseError, readFiles, type CardApplicationData } from '../src/index.ts';
 
 const root = join(import.meta.dirname, 'fixtures', 'way-platform');
 
@@ -44,13 +46,15 @@ function checkApplication(dir: string, app: CardApplicationData, gen: 1 | 2): vo
     assert.equal(day.distanceKm, g.activityDayDistance);
     assert.equal(day.presenceCounter, g.activityDailyPresenceCounter.value);
     assert.deepEqual(
-      day.changes.map((c) => [c.minute, c.activity, c.slot, c.crew, c.cardInserted]),
+      day.changes.map((c) => [c.minute, c.activity, c.slot, c.crew, c.cardInserted, c.manual]),
       g.activityChangeInfo.map((c: any) => [
         c.timeOfChangeMinutes,
         { BREAK_REST: 'rest', AVAILABILITY: 'availability', WORK: 'work', DRIVING: 'driving' }[c.activity as string],
         c.slot === 'DRIVER_SLOT' ? 'driver' : 'co-driver',
-        c.crew,
+        // tachograph-go reports the c bit as crew; with the card out it means "entered manually".
+        c.inserted && c.crew,
         c.inserted,
+        !c.inserted && c.crew,
       ]),
     );
   });
@@ -276,5 +280,38 @@ describe('workshop card', () => {
     assert.equal(c!.newOdometerKm, 100005);
     assert.equal(c!.vuSerialNumber, '12345-0125-0102');
     assert.equal(c!.sensorSerialNumber, '');
+  });
+});
+
+describe('hostile and invalid records', () => {
+  it('reads each byte of the activity ring at most once', () => {
+    // Every record claims the whole ring, so a reader that follows the lengths keeps wrapping.
+    const ring = new Uint8Array(2400);
+    for (let i = 0; i < ring.length; i += 2) ring.set([0x09, 0x60], i);
+    const data = new Uint8Array(4 + ring.length);
+    data.set([0, 0, 0, 2]);
+    data.set(ring, 4);
+    assert.ok(parseDriverActivity(data).length <= 1);
+  });
+
+  it('drops a change whose minute is past the end of the day', () => {
+    assert.equal(decodeChange(1440, 'card'), null);
+    assert.equal(decodeChange(1439, 'card')!.time, '23:59');
+  });
+
+  it('reads the c bit as crew or as manual entry by card status and source', () => {
+    const cardOut = 0x4000 | 0x2000 | (2 << 11) | 60;
+    assert.deepEqual([decodeChange(cardOut, 'card')!.crew, decodeChange(cardOut, 'card')!.manual], [false, true]);
+    assert.deepEqual([decodeChange(0x4000 | 60, 'card')!.crew, decodeChange(0x4000 | 60, 'card')!.manual], [true, false]);
+    assert.equal(decodeChange(cardOut, 'vu')!.crew, true);
+    assert.equal(decodeChange(cardOut, 'vu')!.manual, undefined);
+  });
+
+  it('refuses a BCD date that is not on the calendar', () => {
+    const date = (...b: number[]) => new ByteReader(Uint8Array.from(b)).date();
+    assert.equal(date(0x20, 0x23, 0x02, 0x30), null);
+    assert.equal(date(0x20, 0x23, 0x13, 0x01), null);
+    assert.equal(date(0x00, 0x00, 0x00, 0x00), null);
+    assert.equal(date(0x20, 0x24, 0x02, 0x29), '2024-02-29');
   });
 });

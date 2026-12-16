@@ -10,18 +10,21 @@
 //   Art. 7     continuous driving above 4h30 without a 45 min break (or 15 min followed by 30 min).
 //   Art. 6(1)  driving between two daily rests above 9h; 10h allowed at most twice per fixed week.
 //   Art. 8(2)  a daily rest (regular 11h, split 3h + 9h, reduced 9h) completed within 24h of the end
-//              of the previous daily/weekly rest; with multi-manning (crew flag) 9h within 30h.
+//              of the previous daily/weekly rest; with multi-manning 9h within 30h. Multi-manning is
+//              taken from the crew flag, which must be set on every activity after the first hour.
+//              Without a daily rest the driving period runs on until the next rest of at least 9h.
 //   Art. 8(2)  no more than three reduced daily rests between two weekly rests.
 //   Art. 6(2)  driving above 56h in a fixed week.
 //   Art. 6(3)  driving above 90h in two consecutive fixed weeks.
 //   Art. 8(6)  weekly rest (regular 45h, reduced 24h) starting within 6 x 24h of the end of the
-//              previous weekly rest.
+//              previous weekly rest, and no two reduced weekly rests in a row.
 //
 // NOT handled (the result is indicative only, this is not certified analysis software):
 //   - ferry/train crossing interruptions of rests (Art. 9(1)) and out-of-scope periods,
 //   - Article 12 deviations, national derogations and exemptions (Art. 3, 13), occasional driving
 //     under AETR or non-EU rules, rest taken outside the vehicle versus in it,
-//   - compensation of reduced weekly rests (Art. 8(6), 8(7)) and the 12-day exception for coach tours,
+//   - compensation of reduced weekly rests (Art. 8(6), 8(7)), the two consecutive reduced weekly rests
+//     allowed in international goods transport (Art. 8(6)) and the 12-day exception for coach tours,
 //   - data that starts mid-cycle: the 6 x 24h weekly rest reference is the start of the data,
 //   - activities of the co-driver slot are treated like the driver's own (slot is ignored),
 //   - the two-week check only looks at weeks adjacent in the data.
@@ -38,6 +41,7 @@
 //   daily rest           shortfall against 9h < 1h minor, < 2h serious, otherwise very serious
 //   weekly rest          shortfall against 24h < 4h minor, < 8h serious, otherwise very serious
 //   4th reduced daily rest   always minor
+//   2nd reduced weekly rest in a row   always minor (no row in Annex I; this library's choice)
 // The official annex has finer rows (separate thresholds for 9h/10h days, reduced rests, etc.);
 // verify against the legal text before relying on the classification.
 
@@ -47,7 +51,7 @@ export type InfringementSeverity = 'minor' | 'serious' | 'very_serious';
 
 export interface Infringement {
   /** snake_case id: continuous_driving, daily_driving, weekly_driving, two_week_driving, daily_rest,
-   * daily_rest_reduced_limit, weekly_rest. */
+   * daily_rest_reduced_limit, weekly_rest, weekly_rest_reduced_consecutive. */
   rule: string;
   severity: InfringementSeverity;
   /** ISO 8601 UTC timestamps. */
@@ -223,7 +227,7 @@ function buildSegments(days: ActivityDay[]): Segment[] {
       push({
         start: base + iv.start,
         end: base + iv.end,
-        kind: iv.cardInserted ? iv.activity : 'unknown',
+        kind: iv.cardInserted || iv.manual ? iv.activity : 'unknown',
         crew: change?.crew ?? false,
         phantom: false,
       });
@@ -256,7 +260,6 @@ interface Calendar {
   dayStart(t: number): number;
   nextDay(t: number): number;
   weekStart(t: number): number;
-  nextWeek(t: number): number;
   dateKey(t: number): string;
 }
 
@@ -280,20 +283,37 @@ function makeCalendar(timeZone: string): Calendar {
     return Date.UTC(p.year!, p.month! - 1, p.day!, p.hour!, p.minute!) / 60000 - t;
   };
   const dayNumber = (t: number): number => Math.floor((t + offset(t)) / MIN.day);
-  const dayStart = (t: number): number => {
-    const local = dayNumber(t) * MIN.day;
-    const guess = local - offset(t);
-    return local - offset(guess);
+  /** The instant local day `n` (days since 1970-01-01) begins. */
+  const startOfDay = (n: number): number => {
+    const local = n * MIN.day;
+    const guess = local - offset(local - offset(local));
+    if (dayNumber(guess) >= n && dayNumber(guess - 1) < n) return guess;
+    // Where the clock jumps at midnight the guess lands in the wrong day: search for the first
+    // minute of day n. Offsets stay within a day, so the answer lies within a day of `local`.
+    let lo = local - MIN.day;
+    let hi = local + MIN.day;
+    while (hi - lo > 1) {
+      const mid = Math.floor((lo + hi) / 2);
+      if (dayNumber(mid) >= n) hi = mid;
+      else lo = mid;
+    }
+    return hi;
   };
   const weekStart = (t: number): number => {
-    const weekday = (dayNumber(t) + 3) % 7; // 1970-01-01 was a Thursday; Monday = 0
-    return dayStart(dayStart(t) - weekday * MIN.day + 720);
+    const n = dayNumber(t);
+    return startOfDay(n - ((((n + 3) % 7) + 7) % 7)); // 1970-01-01 was a Thursday; Monday = 0
+  };
+  // Days are counted by date, not by adding hours: a zone can change its offset by two hours at once.
+  const nextDay = (t: number): number => {
+    for (let n = dayNumber(t) + 1; ; n++) {
+      const s = startOfDay(n);
+      if (s > t) return s;
+    }
   };
   return {
-    dayStart,
-    nextDay: (t) => dayStart(dayStart(t) + MIN.day + 60),
+    dayStart: (t) => startOfDay(dayNumber(t)),
+    nextDay,
     weekStart,
-    nextWeek: (t) => weekStart(t + MIN.week + 720),
     dateKey: (t) => new Date((t + offset(t)) * 60000).toISOString().slice(0, 10),
   };
 }
@@ -387,7 +407,9 @@ function checkDailyPeriods(
   const extensions = new Map<number, number>();
 
   for (;;) {
-    const crew = active.some((p) => p.crew && p.start >= begin && p.start < begin + MIN.day);
+    // Art. 4(o): another driver is present for the whole period, except during its first hour.
+    const window = active.filter((p) => p.start >= begin && p.start < begin + 30 * 60);
+    const crew = window.some((p) => p.crew) && window.every((p) => p.crew || p.start < begin + 60);
     const limit = begin + (crew ? 30 * 60 : MIN.day);
     const candidates = runs.filter((r) => r.end > begin && r.start < limit);
     const eff = (r: Period): number => Math.min(r.end, limit) - Math.max(r.start, begin);
@@ -429,12 +451,10 @@ function checkDailyPeriods(
       end = tEnd;
       ongoing = true;
     } else {
-      const best = candidates.reduce<Period | undefined>(
-        (b, r) => (!b || r.end - Math.max(r.start, begin) > b.end - Math.max(b.start, begin) ? r : b),
-        undefined,
-      );
-      // A long rest that started inside the window but finished too late still ends the period.
-      end = best && best.end - Math.max(best.start, begin) >= MIN.reducedDailyRest ? best.end : limit;
+      // The driving period runs on until a rest long enough to end it, however late that rest finishes.
+      const late = runs.find((r) => r.end > begin && r.end - Math.max(r.start, begin) >= MIN.reducedDailyRest);
+      end = late ? late.end : tEnd;
+      ongoing = !late;
       const measured = Math.max(0, ...candidates.map(eff));
       const shortfall = MIN.reducedDailyRest - measured;
       out.push({
@@ -452,11 +472,8 @@ function checkDailyPeriods(
     for (const p of driving) driven += Math.max(0, Math.min(p.end, end) - Math.max(p.start, begin));
     const week = cal.weekStart(begin);
     const used = extensions.get(week) ?? 0;
-    if (ongoing) {
-      return Math.max(0, (used < 2 ? MIN.extendedDailyDriving : MIN.dailyDriving) - driven);
-    }
-    if (driven > MIN.extendedDailyDriving || (driven > MIN.dailyDriving && used >= 2)) {
-      const applied = driven > MIN.extendedDailyDriving ? MIN.extendedDailyDriving : MIN.dailyDriving;
+    const applied = used < 2 ? MIN.extendedDailyDriving : MIN.dailyDriving;
+    if (driven > applied) {
       out.push({
         rule: 'daily_driving',
         severity: bySteps(driven - applied, 120, 270),
@@ -469,9 +486,9 @@ function checkDailyPeriods(
             ? `Daily driving ${hm(driven)} exceeds the 10h maximum`
             : `Daily driving ${hm(driven)} exceeds 9h and the 10h extension was already used twice in the week of ${cal.dateKey(week)}`,
       });
-    } else if (driven > MIN.dailyDriving) {
-      extensions.set(week, used + 1);
     }
+    if (ongoing) return Math.max(0, applied - driven);
+    if (driven > MIN.dailyDriving) extensions.set(week, used + 1);
     begin = end;
   }
 }
@@ -479,18 +496,28 @@ function checkDailyPeriods(
 /** Art. 8(6): a weekly rest of at least 24h must start within 6 x 24h of the end of the previous one. */
 function checkWeeklyRest(runs: Period[], from: number, tEnd: number, report: ComplianceReport): void {
   let reference = from;
+  let previousReduced = false;
   for (;;) {
     const deadline = reference + MIN.weeklyRestWindow;
     const inWindow = runs.filter((r) => r.start >= reference && r.start <= deadline);
     const found = inWindow.find((r) => r.end - r.start >= MIN.weeklyRestReduced);
     if (found) {
       const minutes = found.end - found.start;
-      report.weeklyRests.push({
-        start: iso(found.start),
-        end: iso(found.end),
-        minutes,
-        kind: minutes >= MIN.weeklyRestRegular ? 'regular' : 'reduced',
-      });
+      const reduced = minutes < MIN.weeklyRestRegular;
+      report.weeklyRests.push({ start: iso(found.start), end: iso(found.end), minutes, kind: reduced ? 'reduced' : 'regular' });
+      // Art. 8(6): any two consecutive weeks hold at least one regular weekly rest.
+      if (reduced && previousReduced) {
+        report.infringements.push({
+          rule: 'weekly_rest_reduced_consecutive',
+          severity: 'minor',
+          start: iso(found.start),
+          end: iso(found.end),
+          measuredMinutes: minutes,
+          limitMinutes: MIN.weeklyRestRegular,
+          message: `Second reduced weekly rest (${hm(minutes)}) in a row; one of two consecutive weekly rests must be a regular 45h rest`,
+        });
+      }
+      previousReduced = reduced;
       reference = found.end;
       continue;
     }
@@ -508,6 +535,7 @@ function checkWeeklyRest(runs: Period[], from: number, tEnd: number, report: Com
     });
     const late = runs.find((r) => r.start > deadline && r.end - r.start >= MIN.weeklyRestReduced);
     reference = late ? late.end : deadline;
+    previousReduced = false;
   }
 }
 

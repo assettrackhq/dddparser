@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+Fixes from an audit of the parser, the signature checks and the driving time rules:
+
+- Signature verification: a card download that repeats a file fails verification, and the parser keeps the first copy with a warning. A vehicle unit download whose parsing stopped early (`incomplete`, new) is not valid. The unsigned interface version transfer (TREP 0x00) is skipped. The Gen1 overview signature covers the data after the two certificates (Annex 1B Appendix 7, DDP_029). An invalid `at` date throws instead of turning off validity checks.
+- Parsing: a card activity ring is read at most once, whatever the record lengths say. Activity changes past minute 1439 and BCD dates that are not on the calendar are dropped. A vehicle unit with tens of thousands of card sessions no longer overflows the stack.
+- Activity changes on a card: with the card out, the `c` bit means the activity was entered manually (`manual`, new), not crew. `dayIntervals` carries it as `ActivityInterval.manual`. Manually entered activities count in `analyzeDrivingTimes`.
+- Driving times: day boundaries follow the calendar, so a zone that moves its clock by two hours (Antarctica/Troll) no longer hangs, and one that skips midnight (America/Havana) no longer loses a date. A daily period without a daily rest runs on until a rest of at least 9h, instead of resetting after 24h. A period the data ends in is checked for daily driving. A day over 10h uses up one of the two extensions. Multi-manning needs the crew flag on every activity after the first hour. Two reduced weekly rests in a row are reported as `weekly_rest_reduced_consecutive`.
+
 ## 0.2.1
 
 Fixes found by testing against Gen2 version 1 vehicle unit downloads from a Continental DTCO 4.0:

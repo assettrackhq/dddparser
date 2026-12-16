@@ -4,7 +4,8 @@ import { analyzeDrivingTimes } from '../src/compliance.ts';
 import type { ActivityChange, ActivityDay } from '../src/activity.ts';
 import type { Activity } from '../src/codes.ts';
 
-type Entry = [activity: Activity, minutes: number, flags?: { crew?: boolean; cardInserted?: boolean }];
+type Flags = { crew?: boolean; cardInserted?: boolean; manual?: boolean };
+type Entry = [activity: Activity, minutes: number, flags?: Flags];
 
 /**
  * Builds whole activity days from a sequence of (activity, duration) entries starting at 00:00 of `start`.
@@ -14,7 +15,7 @@ type Entry = [activity: Activity, minutes: number, flags?: { crew?: boolean; car
 function timeline(start: string, entries: Entry[]): ActivityDay[] {
   const base = Date.parse(`${start}T00:00:00Z`) / 60000;
   const changes = new Map<number, ActivityChange[]>();
-  const add = (abs: number, activity: Activity, flags: { crew?: boolean; cardInserted?: boolean } = {}): void => {
+  const add = (abs: number, activity: Activity, flags: Flags = {}): void => {
     const dayIndex = Math.floor((abs - base) / 1440);
     const minute = abs - base - dayIndex * 1440;
     const list = changes.get(dayIndex) ?? [];
@@ -26,6 +27,7 @@ function timeline(start: string, entries: Entry[]): ActivityDay[] {
       slot: 'driver',
       crew: flags.crew ?? false,
       cardInserted: flags.cardInserted ?? true,
+      manual: flags.manual,
     });
   };
   let cursor = base;
@@ -315,5 +317,76 @@ describe('time zones', () => {
     // 23:00 UTC is 01:00 on Tuesday in Helsinki (UTC+2).
     assert.equal(helsinki.days.find((d) => d.date === '2024-01-02')!.driving, 435);
     assert.equal(utc.days.find((d) => d.date === '2024-01-01')!.driving, 60);
+  });
+});
+
+describe('findings from the audit', () => {
+  it('finishes in a zone that moves its clock by two hours', () => {
+    // Antarctica/Troll goes back from UTC+2 to UTC+0 on 2024-10-27, a 26-hour day.
+    const days = timeline('2024-10-25', [rest(360), ...cleanDay(), ...cleanDay(), ...cleanDay(), rest(3000)]);
+    const report = analyzeDrivingTimes(days, { timeZone: 'Antarctica/Troll' });
+    assert.deepEqual(report.infringements, []);
+    assert.ok(report.days.some((d) => d.date === '2024-10-27'));
+  });
+
+  it('keeps every date in a zone that skips midnight', () => {
+    // America/Havana jumps from 00:00 to 01:00 on 2024-03-10.
+    const days = timeline('2024-03-08', [rest(360), ...cleanDay(), ...cleanDay(), ...cleanDay(), rest(3000)]);
+    const dates = analyzeDrivingTimes(days, { timeZone: 'America/Havana' }).days.map((d) => d.date);
+    assert.deepEqual(dates.slice(0, 4), ['2024-03-07', '2024-03-08', '2024-03-09', '2024-03-10']);
+  });
+
+  it('flags the daily driving of a period the data ends in', () => {
+    const report = analyzeDrivingTimes(timeline('2024-01-01', [rest(360), drive(270), rest(45), drive(270), rest(45), drive(120)]));
+    assert.deepEqual(report.infringements.map((i) => [i.rule, i.measuredMinutes]), [['daily_driving', 660]]);
+    assert.equal(report.remainingToday, 0);
+  });
+
+  it('keeps counting daily driving until a rest of at least 9h', () => {
+    // 8h of driving on each side of the 24h mark, with only work between them.
+    const days = timeline('2024-01-01', [rest(360), drive(240), rest(45), drive(240), work(915), rest(45), drive(240), rest(45), drive(240), rest(2000)]);
+    const found = analyzeDrivingTimes(days).infringements;
+    assert.deepEqual(found.map((i) => i.rule).sort(), ['daily_driving', 'daily_rest']);
+    assert.equal(found.find((i) => i.rule === 'daily_driving')!.measuredMinutes, 960);
+  });
+
+  it('uses up an extension on a day over 10h', () => {
+    const elevenHours: Entry[] = [drive(270), rest(45), drive(270), rest(45), drive(120), rest(690)];
+    const tenHours: Entry[] = [drive(240), rest(45), drive(240), rest(45), drive(120), rest(750)];
+    const days = timeline('2024-01-01', [rest(360), ...elevenHours, ...tenHours, ...tenHours, rest(5000)]);
+    const found = analyzeDrivingTimes(days).infringements;
+    assert.deepEqual(found.map((i) => [i.rule, i.measuredMinutes, i.limitMinutes]), [
+      ['daily_driving', 660, 600],
+      ['daily_driving', 600, 540],
+    ]);
+  });
+
+  it('needs the crew flag on every activity after the first hour', () => {
+    const entries: Entry[] = [
+      rest(420),
+      ['driving', 240, { crew: true }],
+      rest(45),
+      drive(240),
+      work(435),
+      rest(540),
+      drive(120),
+      rest(2400),
+    ];
+    assert.deepEqual(rules(timeline('2024-01-01', entries)), ['daily_rest']);
+  });
+
+  it('flags two reduced weekly rests in a row', () => {
+    const week = (weeklyRest: number): Entry[] => [...Array.from({ length: 5 }, () => cleanDay()).flat(), ...cleanDay(weeklyRest)];
+    const twice = analyzeDrivingTimes(timeline('2024-01-01', [rest(420), ...week(1440), ...week(1440), drive(60)]));
+    assert.deepEqual(twice.weeklyRests.map((r) => r.kind), ['reduced', 'reduced']);
+    assert.deepEqual(twice.infringements.map((i) => i.rule), ['weekly_rest_reduced_consecutive']);
+    const alternating = analyzeDrivingTimes(timeline('2024-01-01', [rest(420), ...week(1440), ...week(2700), drive(60)]));
+    assert.deepEqual(alternating.infringements, []);
+  });
+
+  it('counts activities entered manually while the card was out', () => {
+    const m: Flags = { cardInserted: false, manual: true };
+    const entries: Entry[] = [rest(360), ['driving', 270, m], ['rest', 45, m], ['driving', 270, m], ['rest', 45, m], ['driving', 120, m], rest(1500)];
+    assert.deepEqual(rules(timeline('2024-01-01', entries)), ['daily_driving']);
   });
 });

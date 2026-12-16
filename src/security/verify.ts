@@ -24,6 +24,8 @@ function message(e: unknown): string {
 }
 
 function gen1Anchors(options: VerifyOptions): Gen1Anchor[] {
+  // An invalid date compares false against both validity bounds and would let an expired chain pass.
+  if (options.at !== undefined && !Number.isFinite(options.at.getTime())) throw new Error('Invalid options.at: not a valid date');
   const anchors: Gen1Anchor[] = [];
   if (options.embeddedRoots !== false) anchors.push(parseGen1RootKey(ERCA_GEN1_ROOT_KEY));
   (options.gen1Roots ?? []).forEach((bytes, i) => {
@@ -69,7 +71,7 @@ function generationReport(generation: 1 | 2, chain: ChainResult<unknown>, items:
 }
 
 function overall(generations: GenerationReport[], error?: string): VerificationReport {
-  const report: VerificationReport = { valid: generations.length > 0 && generations.every((g) => g.valid), generations };
+  const report: VerificationReport = { valid: !error && generations.length > 0 && generations.every((g) => g.valid), generations };
   if (error) report.error = error;
   else if (generations.length === 0) report.error = 'No signed data to verify';
   return report;
@@ -131,14 +133,24 @@ async function verifyCardGeneration(
     chain = result;
   }
 
+  // A second copy of a file would be parsed in place of the one whose signature is checked here.
+  const copies = new Map<string, number>();
+  for (const f of mine) copies.set(`${f.fid}:${f.signature}`, (copies.get(`${f.fid}:${f.signature}`) ?? 0) + 1);
+  const repeated = (fid: number): boolean => (copies.get(`${fid}:false`) ?? 0) > 1 || (copies.get(`${fid}:true`) ?? 0) > 1;
+
   const items: SignedItemResult[] = [];
   const seen = new Set<number>();
   for (const f of data) {
     if (UNSIGNED_FIDS.has(f.fid) || seen.has(f.fid)) continue;
     seen.add(f.fid);
+    const id = { fid: f.fid, name: fidName(f.fid) };
+    if (repeated(f.fid)) {
+      items.push({ ...id, ok: false, error: 'File appears more than once in the download' });
+      continue;
+    }
     const sig = sigs.find((s) => s.fid === f.fid)?.data ?? null;
     if (f.data.length === 0 && sig === null) continue;
-    items.push(await checkItem({ fid: f.fid, name: fidName(f.fid) }, f.data, sig, verifier));
+    items.push(await checkItem(id, f.data, sig, verifier));
   }
   for (const s of sigs) {
     if (seen.has(s.fid)) continue;
@@ -151,7 +163,9 @@ async function verifyCardGeneration(
 /**
  * Verifies the signatures and certificate chains of a card download (driver, workshop, control or company
  * card; Gen1 and Gen2 data are checked independently). Never throws for bad card data: problems are in the
- * report. Throws only for invalid `options` (a malformed root key or certificate).
+ * report. Throws only for invalid `options` (a malformed root key or certificate, an invalid date).
+ * Pass the bytes rather than `parseCard(...).files` to have a framing error fail the report: the file
+ * list holds only what was read before it.
  */
 export async function verifyCard(input: Uint8Array | ArrayBuffer | RawFile[], options: VerifyOptions = {}): Promise<VerificationReport> {
   let files: RawFile[];
@@ -186,6 +200,8 @@ export interface VehicleUnitSignatureInput {
     signedData: Uint8Array;
     signature: Uint8Array | null;
   }[];
+  /** Set when parsing stopped before the end of the data: the report is then invalid. */
+  incomplete?: string | null;
   /** Null when the download has no overview transfer. */
   overview: { mscaCertificate: Uint8Array | null; vuCertificate: Uint8Array | null } | null;
 }
@@ -210,7 +226,8 @@ export async function verifyVehicleUnit(download: VehicleUnitSignatureInput, opt
   const generations: GenerationReport[] = [];
 
   for (const g of [1, 2] as const) {
-    const transfers = download.transfers.filter((t) => (t.generation === 'gen1' ? 1 : 2) === g);
+    // TREP 0x00, the interface version, is never signed.
+    const transfers = download.transfers.filter((t) => t.trep !== 0x00 && (t.generation === 'gen1' ? 1 : 2) === g);
     if (transfers.length === 0) continue;
     const usable = certGen === g;
     const ca = usable ? mscaCertificate : null;
@@ -249,5 +266,5 @@ export async function verifyVehicleUnit(download: VehicleUnitSignatureInput, opt
     for (const t of transfers) items.push(await checkItem({ trep: t.trep, name: t.name }, t.signedData, t.signature, verifier));
     generations.push(generationReport(g, chain, items));
   }
-  return overall(generations);
+  return overall(generations, download.incomplete ? `Download incomplete: ${download.incomplete}` : undefined);
 }

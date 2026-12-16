@@ -350,7 +350,14 @@ export function parseDriverCard(input: Uint8Array | ArrayBuffer): DriverCard {
 
 function parseApplication(files: RawFile[], gen: Generation, cardType: CardType, warnings: string[]): CardApplicationData {
   const out: CardApplicationData = {};
+  const seen = new Set<number>();
   for (const { fid, data } of files) {
+    // verifyCard fails a download that repeats a file; the first copy is kept so that nothing replaces signed data.
+    if (seen.has(fid)) {
+      warnings.push(`Gen${gen} file 0x${hex(fid)} appears more than once: the later copy was ignored`);
+      continue;
+    }
+    seen.add(fid);
     if (data.length === 0) continue;
     try {
       parseFile(out, fid, data, gen, cardType);
